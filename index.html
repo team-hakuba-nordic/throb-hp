@@ -1,16 +1,363 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HAKUBA THROB SPORTS テスト</title>
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HAKUBA THROB SPORTS</title>
+<meta name="description" content="白馬を拠点とする、クロスカントリースキー・スキージャンプのチーム HAKUBA THROB SPORTS の公式サイトです。">
 <style>
-  body{margin:0;background:#0A0D10;color:#E8EEF2;font-family:sans-serif;text-align:center;padding:60px 16px}
-  h1{color:#E0601F;font-size:1.8rem}
-</style>
-</head>
-<body>
-  <h1>HAKUBA THROB SPORTS</h1>
-  <p>テストページです。このページが見えれば、公開は成功です。</p>
-</body>
-</html>
+:root{--ink:#E8EEF2;--muted:#9AAAB5;--line:#2B353D;--accent:#E0601F;--ice:#1B2730;--bg:#0A0D10;--panel:#12171B;--edge:#3A4852}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+.app{display:flex;flex-direction:column;height:100%}
+nav{flex:none;background:#000;display:flex;flex-wrap:wrap;align-items:stretch;border-bottom:3px solid var(--accent)}
+nav .logo{color:#fff;font-weight:800;letter-spacing:.06em;padding:0 14px;font-size:.8rem;display:flex;align-items:center}
+nav a{color:#E6F2F9;text-decoration:none;padding:9px 11px;font-size:.78rem;font-weight:700;border-left:1px solid rgba(255,255,255,.12);flex:1 1 auto;text-align:center;white-space:nowrap}
+nav a:hover,nav a.on{background:var(--accent);color:#fff}
+[data-pg].off{display:none}
+main{flex:1;overflow-y:auto;scroll-behavior:smooth}
+main{scrollbar-width:none;-ms-overflow-style:none;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+main::-webkit-scrollbar{display:none}
+.w{max-width:960px;margin:0 auto;padding:0 16px}
+.hero{position:relative;background:#000;display:flex;justify-content:center}
+.hero>img{display:block;width:auto;max-width:100%;max-height:380px;height:auto;object-fit:contain}
+.hero{flex-direction:column;align-items:center}.hero .w{width:100%;max-width:none;padding:10px max(16px,calc((100% - 928px)/2));background:#10293A}
+.hero h1{margin:0;color:#fff;font-size:clamp(1.5rem,5.5vw,2.4rem);letter-spacing:.08em;line-height:1.2}
+.hero p{margin:2px 0 0;color:#E6F2F9;font-size:.9rem}
+.sec{padding:22px 0;background:var(--panel);border-bottom:1px solid var(--line)}
+.sec.g{background:transparent}
+h2{margin:0 0 12px;font-size:1.2rem;padding-left:10px;border-left:5px solid var(--accent)}
+h3{margin:0;font-size:1rem;line-height:1.4}
+.sec p{margin:0 0 6px}
+.row{display:flex;gap:18px;align-items:flex-start}
+.row>img{width:200px;height:134px;object-fit:contain;background:#000;border:1px solid var(--line);flex:none}
+.q{margin:10px 0;padding:6px 12px;font-size:.88rem;background:var(--ice);border-left:3px solid #7FB3CC;font-weight:700}
+.btn{display:inline-block;margin:6px 8px 0 0;padding:7px 16px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;border-radius:3px;cursor:pointer}
+.btn.l{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.c{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--edge);display:flex;gap:12px;padding:10px;min-width:0}
+.c img{width:110px;height:90px;object-fit:contain;background:#000;flex:none;background:var(--ice)}
+.c p{margin:2px 0;color:var(--muted);font-size:.85rem}
+.c p.s{color:var(--accent);font-weight:700}
+.c .btn{padding:4px 12px;font-size:.78rem;margin-top:4px}
+.ev{margin:0;padding:0;list-style:none}
+.ev li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.ev b{color:var(--accent)}
+.coach{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.coach img{width:130px;height:auto;align-self:flex-start;object-fit:contain;background:#000;flex:none;border:1px solid var(--line)}
+.coach .r{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.04em}
+.coach .e{color:var(--muted);font-size:.78rem;letter-spacing:.06em}
+.coach p{font-size:.9rem}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.gal img{width:100%;height:auto;object-fit:contain;background:#000;border:1px solid var(--line)}
+.bn{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;background:#000;border:1px solid var(--line);margin:8px 0}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0;align-items:start}
+.menu img{width:100%;height:auto;border:1px solid var(--line);background:var(--panel)}
+.sm,.sm p{font-size:.88rem}
+.sm p.note{font-size:.8rem}
+.post{border:1px solid var(--line);border-top:4px solid var(--edge);padding:14px 16px;background:var(--panel)}
+.pt{font-size:1.15rem;margin-bottom:6px}
+.post .m{display:flex;align-items:center;gap:8px}
+.av{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.pi{display:block;width:100%;max-width:420px;height:auto;margin:12px 0;border:1px solid var(--line)}
+.post .m{color:var(--muted);font-size:.8rem;margin:6px 0 12px}
+.post p{font-size:.9rem}
+.note{color:var(--muted);font-size:.82rem}
+.cal{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:8px}
+.cal th{padding:6px 0;font-size:.78rem;color:var(--muted);border:1px solid var(--line);background:var(--bg)}
+.cal td{vertical-align:top;height:74px;padding:3px 4px;border:1px solid var(--line);font-size:.78rem;overflow:hidden}
+.cal td.o{color:#5d6b75}
+.cal .e{display:block;margin-top:2px;padding:1px 3px;background:var(--accent);color:#fff;font-size:.66rem;line-height:1.3;border-radius:2px}
+.cal .e b{font-weight:700}
+.ct{font-weight:700;margin:0 0 4px}
+.evc{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--edge);padding:12px 14px;margin:10px 0}
+.evc .d{color:var(--accent);font-weight:700;font-size:.85rem}
+.evc p{font-size:.88rem;margin:4px 0}
+#contact{background:#000}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.cf>img{width:100%;height:auto;max-height:620px;object-fit:contain;background:#000;display:block}
+.cf h2{border:0;padding:0;margin:0 0 18px;text-align:center;font-size:1.7rem;font-weight:400;letter-spacing:.04em}
+.fm .r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fm input,.fm textarea{display:block;width:100%;margin:0 0 6px;padding:12px 4px 8px;background:transparent;color:#fff;border:0;border-bottom:1px solid #fff;border-radius:0;font:inherit;font-size:.9rem;outline:0}
+.fm input::placeholder,.fm textarea::placeholder{color:#fff;opacity:1}
+.fm textarea{height:130px;resize:none;padding-top:14px}
+.fm button{display:block;width:100%;margin-top:24px;padding:14px 0;background:#fff;color:#000;border:0;border-radius:0;font-size:.95rem;cursor:pointer}
+.ci{margin-top:26px;text-align:center}
+.ci p{margin:0 0 4px}
+.up{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel)}
+.upt{background:var(--accent);color:#fff;display:flex;justify-content:space-between;padding:8px 16px;letter-spacing:.12em;font-size:.85rem}
+.upb{padding:16px}.upb .big{font-size:1.9rem;font-weight:900;color:var(--accent);margin:0 0 4px;line-height:1.3}
+.mt{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+.mt button{font:inherit;font-size:.88rem;font-weight:700;padding:6px 18px;border:1px solid var(--edge);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer}
+.mt button.on{background:var(--ink);color:#000;border-color:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.mk,.t{display:block;border:1px solid transparent;border-radius:6px;font-weight:700}
+.mk{display:inline-block;padding:1px 10px;font-size:.78rem;border-radius:999px}
+.practice{background:#1D3A4F;color:#BFE3F7;border-color:#4F89AA}
+.camp{background:#2B2550;color:#D6CFF5;border-color:#7F70C8}
+.race{background:#4A2410;color:#FFD2B5;border-color:#E8864F}
+.event{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+.mc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);background:var(--panel)}
+.mc .h{padding:5px 0;text-align:center;font-size:.76rem;font-weight:700;color:var(--muted);background:var(--bg);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mc .h.su{color:#FF8A5C}.mc .h.sa{color:#7FC4EE}
+.mc .d{min-width:0;min-height:96px;padding:4px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:3px;font-size:.78rem}
+.mc .d.z{background:var(--bg)}
+.mc .dn{font-weight:700}
+.mc .su .dn,.mc .d.su .dn{color:#FF8A5C}.mc .d.sa .dn{color:#7FC4EE}
+.t{padding:1px 5px;font-size:.66rem;line-height:1.35;overflow:hidden;min-width:0}
+.t .s{display:none}.t .a{display:block}.t .b{display:block;font-weight:500;font-size:.9em}
+.pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:12px 0;padding:12px 16px;background:var(--ice);border-left:5px solid var(--accent)}
+.pr .k{font-weight:700}.pr .n{font-size:2.2rem;font-weight:900;color:var(--accent);line-height:1.1}.pr .u{font-weight:700}
+.pt2{width:100%;max-width:520px;border-collapse:collapse;margin:8px 0 12px;background:var(--panel);border:1px solid var(--line)}
+.pt2 th,.pt2 td{padding:9px 12px;border-top:1px solid var(--line);text-align:left;font-weight:500;font-size:.9rem}
+.pt2 tr:first-child th,.pt2 tr:first-child td{border-top:0}
+.pt2 td{text-align:right;font-weight:700;white-space:nowrap;width:6.5em}
+.sc{border:1px solid var(--line);border-top:4px solid var(--accent);background:var(--panel);padding:12px 14px;margin:12px 0}
+.sc h3{font-size:1.05rem;margin-bottom:6px;color:#fff}
+.kv{width:100%;border-collapse:collapse;margin:8px 0}
+.kv th,.kv td{padding:8px 6px;border-top:1px solid var(--line);vertical-align:top;font-size:.86rem;text-align:left;font-weight:500}
+.kv th{width:34%;color:var(--muted);font-weight:700}
+.kv td{font-weight:700}
+.nt{margin:6px 0;padding-left:1.2em;font-size:.86rem}.nt li{margin:3px 0}
+.ic{width:18px;height:18px;vertical-align:-4px;margin-right:6px;display:inline-block}img.ic{filter:invert(1)}
+.sns{display:flex;justify-content:center;gap:26px;margin-top:22px}
+.sns a{display:flex;flex-direction:column;align-items:center;gap:7px;text-decoration:none;color:var(--ink);font-size:.78rem;font-weight:700}
+.sns .si{width:54px;height:54px;border-radius:15px;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;background:var(--panel)}
+.sns .si svg{width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sns .si svg .f{fill:var(--ink);stroke:none}
+.sns a:hover .si{border-color:var(--accent)}
+.ft{padding:14px 0 70px;font-size:.8rem;color:var(--muted)}
+@media(max-width:620px){.cf{grid-template-columns:1fr;gap:20px}.cf>img{max-height:420px}.fm .r2{grid-template-columns:1fr;gap:0}.cal td{height:60px;padding:2px;font-size:.7rem}.cal .e{font-size:.56rem}.cards{grid-template-columns:1fr}.row{flex-direction:column}.row>img{width:100%;height:auto;max-height:260px}.coach img,.coach>div[style]{width:100px!important}.hero>img{max-height:300px}.gal,.menu{grid-template-columns:repeat(2,1fr)}.mc .d{min-height:62px;padding:2px}.mc .dn{font-size:.7rem}.t{font-size:.52rem;padding:0 2px;text-align:center;border-radius:3px}.t .f{display:none}.t .s{display:inline}nav{display:flex;flex-wrap:wrap}nav .logo{display:none}nav a{flex:1 0 24%;padding:7px 0;font-size:.64rem;letter-spacing:-.03em;border-left:0;border-bottom:1px solid rgba(255,255,255,.12);overflow:hidden}}
+</style></head><body>
+<!-- 【書き換えの手順】 文章を直すときは、日本語の部分だけを直してください。<と>で囲まれた部分（タグ）は、触らないでください。 -->
+<div class="app">
+<nav>
+<span class="logo">THROB</span>
+<a href="#home">ホーム</a><a href="#team">アスリート</a><a href="#schedule">スケジュール</a><a href="#school">スクールメニュー</a><a href="#blog">ブログ</a><a href="#sponsor">スポンサー</a><a href="#contact">お問い合わせ</a>
+</nav>
+<main id="top">
+
+<!-- ================ ホーム（トップの写真、THROBとは、スタッフコーチ、SNS） ================ -->
+<div id="home" data-pg="home" class="hero"><img src="https://static.wixstatic.com/media/01eca6_f34315e63fd74e6c90263eefe3371a5f~mv2.jpg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_f34315e63fd74e6c90263eefe3371a5f~mv2.jpg" alt=""><div class="w"><h1>HAKUBA THROB SPORTS</h1></div></div>
+
+<div data-pg="home" class="sec sm"><div class="w"><h2>THROBとは</h2>
+<div class="row"><img src="https://static.wixstatic.com/media/01eca6_7dcd4b03fb5744ef87622abc044fe1d9~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_7dcd4b03fb5744ef87622abc044fe1d9~mv2.jpeg" alt="">
+<div><p>THROBとは鼓動する感動する躍動するという意味があります。<br>
+ノルディックスキーを通して、練習会やレースを通して<br>
+感動を共に共有していきましょう。</p>
+</div></div>
+<p style="margin-top:14px"><b>感動と躍動を</b></p>
+<p>国内唯一、誰でもクロスカントリースキーとスキージャンプのレッスンを受けることができるクラブチームです。初めての人からオリンピアンまで、子どもから大人まで多くのスキーヤーが集まるチームです。</p>
+<p>各々が目標を達成できるように、ノルディックスキーを最大限に楽しむ環境を提供できるように、日々活動していきます。</p>
+<div class="gal"><img src="https://static.wixstatic.com/media/01eca6_5642990f289d40919bfd9235fd0e2fd0~mv2.jpg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_5642990f289d40919bfd9235fd0e2fd0~mv2.jpg" alt=""><img src="https://static.wixstatic.com/media/01eca6_4d156e0f411745699e7885a3b6fc1750~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_4d156e0f411745699e7885a3b6fc1750~mv2.jpeg" alt=""><img src="https://static.wixstatic.com/media/01eca6_6d3cdc63faaf4b888d862106500be00c~mv2.jpg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_6d3cdc63faaf4b888d862106500be00c~mv2.jpg" alt=""></div>
+</div></div>
+
+<div data-pg="home" class="sec sm"><div class="w"><h2>スタッフコーチ</h2>
+<p class="note">皆さんの目標に到達できるようにコーチが全力でサポートします</p>
+<div class="coach"><img src="https://static.wixstatic.com/media/01eca6_6770cbad9e7a4d8db193b1faa7f9eb2e~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_6770cbad9e7a4d8db193b1faa7f9eb2e~mv2.jpeg" alt=""><div><div class="r">CEO / coach</div><h3>上村亮介 <span class="e">RYOSUKE KAMIMURA</span></h3><p>クロスカントリースキーからコンバインドに転向。22歳からジャンプを始め、3年目で全日本選手権5位という結果を出す。後半のクロスカントリースキーはトップタイムを常に記録。全日本チームのコーチの経験も活かし、体の動き作りからスキーの動きまで、皆様の目標に向けて共に練習していきましょう。</p></div></div>
+<div class="coach"><div style="width:130px;flex:none"></div><div><div class="r">manager / coach</div><h3>永峯寿樹 <span class="e">HISAKI NAGAMINE</span></h3><p>元コンバインドナショナルチーム。ジャンプが得意なことからスペシャルジャンプに転向。コンバインド時代ではジャンプでトップ通過を数多く記録。スキーが好きな気持ちは誰にも負けない。ジャンプ、クロスカントリースキー共にトップレベルの指導をお届けします。</p></div></div>
+<div class="coach" style="border:0"><div style="width:130px;flex:none"></div><div><div class="r">player / coach</div><h3>髙井崚 <span class="e">RYO TAKAI</span></h3><p>学生からスキーを始め、現在6年目、学生スキーヤーの気持ちは誰よりも知っている。レッスンの内容もわかりやすく好評である。</p></div></div>
+</div></div>
+
+
+<div data-pg="home" class="sec sm"><div class="w"><h2>FOLLOW US</h2>
+<div class="sns">
+<a href="https://www.youtube.com/@teamthrob" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="M10 9.2v5.6l5-2.8z"/></svg></span>YouTube</a>
+<a href="https://www.instagram.com/team_hakuba_throb/?hl=ja" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r="1.1"/></svg></span>Instagram</a>
+<a href="https://www.facebook.com/Hakuba-Sports-Team-THROB-103622377967678/" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.4-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4l.6-3.5H14V9.1c0-.4.2-.6.6-.6z"/></svg></span>Facebook</a>
+</div>
+</div></div>
+
+<!-- ================ スクールメニュー（料金・フォームへのリンク） ================ -->
+<div id="school" data-pg="school" class="sec g sm"><div class="w"><h2>スクールメニュー</h2>
+<img class="bn" src="https://static.wixstatic.com/media/01eca6_463ef5b720fe42bd8cc6a789f6824ae8~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_463ef5b720fe42bd8cc6a789f6824ae8~mv2.jpeg" alt="">
+<p><b>TEAM THROB NORDIC SKI SCHOOL</b></p>
+<p>2026/2027　シーズンメンバー募集</p>
+
+<div class="sc"><h3>SCHOOL MEMBER</h3>
+<p>ノルディックスキーを中心に年間の練習会やタイムレースイベントを通してノルディックスキーを最高に楽しみながら上達をしていきます！</p>
+<table class="kv"><tbody>
+<tr><th>料金　学生</th><td>年間50,000円</td></tr>
+<tr><th>料金　一般</th><td>年間70,000円</td></tr>
+<tr><th>参加し放題メニュー</th><td>クロカン練習会／ジャンプ練習会／夏秋冬合宿</td></tr>
+<tr><th>会員特典</th><td>グッズ・アイテム割引／レンタル割引／契約ショップ特典／タイムレース割引</td></tr>
+</tbody></table>
+<p class="note">＊学生新入生は夏期間練習会参加無料<br>＊OB・OG学生料金対応</p></div>
+
+<div class="sc"><h3>ジュニア</h3>
+<p>小学生対象にサマーシーズンのトレーニングのサポート。ランニングやローラースキーを通して心身共に成長していきましょう！！</p>
+<table class="kv"><tbody>
+<tr><th>料金</th><td>練習受け放題　シーズン会員25,000円<br>シーズンローラー貸し出し　10,000円<br>アスリートコース　シーズン会員30,000円<br>（土曜日練習会も参加放題！）</td></tr>
+<tr><th>日時場所</th><td>5月〜10月<br>毎週月曜日　16:30〜18:00　スノーハープ<br>アスリートコース　毎週土曜日　9:00〜15:00　各場所</td></tr>
+<tr><th>やること</th><td>隔週でランニングローラースキーを交互に練習していきます。月に1度のタイムレースやローラー大会なども出場しにいきます！夏のトレーニングが冬に直結するのでぜひ夏から練習していきましょう！！</td></tr>
+<tr><th>会員特典</th><td>グッズ・アイテム割引／レンタル割引／契約ショップ特典／タイムレース割引</td></tr>
+</tbody></table></div>
+
+<div class="sc"><h3>チーム会員</h3>
+<p>チームに対してオンラインレッスンやメニュー作成などをサポート！チームで強くなろう！！</p>
+<table class="kv"><tbody>
+<tr><th>料金</th><td>100,000円〜</td></tr>
+<tr><th>内容</th><td>月に1回オンラインでトレーニング／メニュー作成／相談</td></tr>
+</tbody></table>
+<p class="note">＊回数と料金は要相談</p></div>
+
+<div class="sc"><h3>ビジター</h3>
+<p>単発での練習会参加・オンラインレッスン参加料金</p>
+<table class="kv"><tbody>
+<tr><th>練習会料金　一般</th><td>半日4,000円／1日6,000円</td></tr>
+<tr><th>練習会料金　学生・OB・OG</th><td>半日3,000円／1日5,000円</td></tr>
+<tr><th>プライベートレッスン</th><td>1時間　一般10,000円／学生・OB・OG8,000円</td></tr>
+<tr><th>グループレッスン　一般</th><td>2人以下は10,000円<br>3人以上は1人4,000円</td></tr>
+<tr><th>グループレッスン　学生</th><td>3人以下は10,000円<br>4人以上は1人3,000円</td></tr>
+</tbody></table>
+<p class="note">レンタル料金は、下の「レンタル」をご覧ください。</p></div>
+
+<div class="sc"><h3>注意事項</h3>
+<ul class="nt">
+<li>会員希望の方はフォームに記入し、エントリーをお願い致します。</li>
+<li>練習会タイムレースに参加される方はスポーツ保険に加入をお願いします。</li>
+<li>SNSに写真や動画をあげてますので写りたく無い人はお知らせ願います。</li>
+<li>オンラインはZOOMを使用してやりますのでZOOMの準備をお願い致します。</li>
+<li>白馬以外での練習サポートは別途出張費がかかります。</li>
+</ul>
+<table class="kv"><tbody>
+<tr><th>振り込み先口座</th><td>八十二銀行　白馬支店<br>店番号486　口座番号233336</td></tr>
+</tbody></table></div>
+<h2 style="margin-top:24px">レンタル</h2>
+<table class="pt2"><tbody>
+<tr><th>クロスカントリースキー（1台）</th><td>2,000円</td></tr>
+<tr><th>ローラースキー（1台）</th><td>2,000円</td></tr>
+<tr><th>ストック</th><td>1,000円</td></tr>
+<tr><th>ブーツ</th><td>1,000円</td></tr>
+<tr><th>スキーセット（すべて込み）</th><td>3,000円</td></tr>
+</tbody></table>
+<p><b>レンタルは申込フォームから</b></p>
+<p class="note">Googleフォームが、別のタブで開きます。</p>
+<a class="btn" href="https://forms.gle/a1yRWuErCS21x8QM8" target="_blank" rel="noopener">レンタルフォームを開く</a>
+<h2 style="margin-top:24px">チューンナップ</h2>
+<div class="pr"><span class="k">チューンナップ　1台</span><span class="n">6,600</span><span class="u">円</span></div>
+<p><b>会員登録フォーム</b></p>
+<p class="note">Click</p>
+<a class="btn" href="https://forms.gle/6VVYjA7yY79TRQ6E9" target="_blank" rel="noopener">登録フォーム</a>
+</div></div>
+
+<!-- ================ スケジュール（日程の中身は、下のほうの「練習予定のデータ」で変えます） ================ -->
+<div id="schedule" data-pg="schedule" class="sec"><div class="w"><h2>練習予定</h2>
+<div class="up" style="margin-bottom:16px"><div class="upt"><b>UPCOMING EVENT</b><span>NEXT</span></div>
+<div class="upb"><p class="big">準備中</p><p>次のイベントの情報は、準備ができ次第お知らせします。</p></div></div>
+<div class="mt" id="mt" role="tablist"></div>
+<div class="lg"><span class="mk practice">練習会</span><span class="mk camp">合宿</span><span class="mk race">タイムレース</span><span class="mk event">大会・出張</span></div>
+<p class="ct" id="mh"></p>
+<div class="mc" id="mc"></div>
+</div></div>
+
+<!-- ================ アスリート ================ -->
+<div id="team" data-pg="team" class="sec g"><div class="w"><h2>アスリート</h2>
+<p class="note">Support AthleteTeam</p>
+<div class="row"><img src="https://static.wixstatic.com/media/01eca6_e11e0ba9296c4e88aef99fe2a1d7a610~mv2.jpg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_e11e0ba9296c4e88aef99fe2a1d7a610~mv2.jpg" alt="" style="height:170px">
+<div><h3>山本涼太 <span class="note">Ryota Yamamoto</span></h3>
+<p class="note">長野日野自動車スキークラブ　ノルディックコンバインド</p>
+<p>ノルディックコンバインド日本代表選手。2022年北京オリンピック団体戦銅メダリスト。2026年ミラノコルチナオリンピック団体6位。日本のノルディックコンバインド界のエース。</p>
+<p>ジャンプの技術はピカイチ。課題は後半クロスカントリースキー。技術を磨き金メダルを目指す。</p></div></div>
+</div></div>
+
+<!-- ================ ブログ ================ -->
+<div id="blog" data-pg="blog" class="sec"><div class="w"><h2>THROB blog</h2>
+<div class="post"><h3 class="pt">2025/2026シーズン終了のお知らせ</h3>
+<div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　3月28日　読了時間: 2分</span></div>
+<p>今シーズンも無事に終えることができました。</p>
+<img class="pi" src="https://static.wixstatic.com/media/01eca6_2be06dd3e6354db396720f0e35edf193~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_2be06dd3e6354db396720f0e35edf193~mv2.jpeg" alt="">
+<p>振り返ると、本当にたくさんのドラマがありました。嬉しい瞬間、悔しい瞬間、仲間と分かち合った時間、そのすべてが今シーズンの大切な財産です。一人ひとりの挑戦や成長を間近で見ることができ、改めてこのチーム、この競技の素晴らしさを実感しました。</p>
+<p>そして何より、日頃から支えてくださっている皆さまに心から感謝申し上げます。応援してくださる方々、支援してくださるスポンサーの皆さま、関わってくださるすべての方のおかげで、こうしてシーズンを走り切ることができました。本当にありがとうございます。</p>
+<p>今シーズンで得た経験を糧に、来シーズンはさらに高い目標に挑戦し、より成長した姿をお見せできるよう、THROB一同一層努力していきます。</p>
+<p>そしてシーズンの締めくくりとして、クロスカントリーツアーにも行ってきました。競技としてだけでなく、純粋にスキーを楽しむ時間はとても貴重で、改めてこのスポーツの魅力を感じることができました。笑顔あふれる最高の締めくくりとなりました。</p>
+<img class="pi" src="https://static.wixstatic.com/media/01eca6_d6acf17743564c0d99bb59ec55f53fad~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_d6acf17743564c0d99bb59ec55f53fad~mv2.jpeg" alt="">
+<p>来シーズンも、ノルディックスキーを盛り上げるべく頑張っていきたいと思います。</p>
+<p>TEAM THROBの挑戦は続きます。引き続き、温かい応援をよろしくお願いいたします。</p>
+<p>本当にありがとうございました。</p>
+<img class="pi" src="https://static.wixstatic.com/media/01eca6_4d156e0f411745699e7885a3b6fc1750~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_4d156e0f411745699e7885a3b6fc1750~mv2.jpeg" alt="">
+<p>THROB代表上村</p></div>
+</div></div>
+
+<!-- ================ スポンサー ================ -->
+<div id="sponsor" data-pg="sponsor" class="sec g"><div class="w"><h2>THROB partner</h2>
+<p class="s" style="color:var(--accent);font-weight:700;font-size:1.4rem">comming soon</p>
+<p class="note">スポンサー様へのご提供内容など、スポンサープランについては後日掲載します。</p>
+</div></div>
+
+<!-- ================ お問い合わせ ================ -->
+<div id="contact" data-pg="contact" class="sec"><div class="w">
+<div class="cf">
+<img src="https://static.wixstatic.com/media/01eca6_557103d351964939bda04723e4d4be8a~mv2.jpeg/v1/fit/w_900,h_900,q_85,enc_auto/01eca6_557103d351964939bda04723e4d4be8a~mv2.jpeg" alt="">
+<div><h2>お問い合わせ</h2>
+<form class="fm" id="fm">
+<div class="r2"><input type="text" name="n" placeholder="名前"><input type="email" name="e" placeholder="メールアドレス"></div>
+<input type="text" name="s" placeholder="件名">
+<textarea name="m" placeholder="メッセージを入力してください"></textarea>
+<button type="submit">送信</button>
+</form></div>
+</div>
+<div class="ci">
+<p><b>HAKUBA SPORTS TEAM THROB</b></p>
+<p><a style="color:var(--ink)" href="mailto:teamthrob2020@gmail.com">teamthrob2020@gmail.com</a></p>
+<div class="sns">
+<a href="https://www.youtube.com/@teamthrob" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="M10 9.2v5.6l5-2.8z"/></svg></span>YouTube</a>
+<a href="https://www.instagram.com/team_hakuba_throb/?hl=ja" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r="1.1"/></svg></span>Instagram</a>
+<a href="https://www.facebook.com/Hakuba-Sports-Team-THROB-103622377967678/" target="_blank" rel="noopener"><span class="si"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.4-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4l.6-3.5H14V9.1c0-.4.2-.6.6-.6z"/></svg></span>Facebook</a>
+</div>
+</div>
+</div></div>
+<div class="ft"><div class="w">©2020 by HAKUBA SPORTS TEAM THROB</div></div>
+</main></div>
+<script>
+(function(){
+var m=document.getElementById("top"),
+    P=document.querySelectorAll("[data-pg]"),
+    N=document.querySelectorAll("nav a");
+function show(n){
+  for(var i=0;i<P.length;i++){P[i].classList.toggle("off",P[i].getAttribute("data-pg")!==n);}
+  for(var j=0;j<N.length;j++){N[j].classList.toggle("on",N[j].getAttribute("href")==="#"+n);}
+  m.style.scrollBehavior="auto";m.scrollTop=0;m.style.scrollBehavior="";
+}
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="#"]');
+  if(!a)return;
+  e.preventDefault();
+  show(a.getAttribute("href").slice(1));
+});
+document.getElementById("fm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var f=e.target,b="名前："+f.n.value+"\nメール："+f.e.value+"\n\n"+f.m.value;
+  window.location.href=("mailto:teamthrob2020@gmail.com?subject="+encodeURIComponent(f.s.value)+"&body="+encodeURIComponent(b));
+});
+/* ===== 練習予定のデータ =====
+   1行が1つの予定です。 [月, 開始日, 終了日, "種類", "名前", "場所", "競技"]
+   種類: practice=練習会 / camp=合宿 / race=タイムレース / event=大会・出張
+   予定を足す・消すときは、1行ごと（カンマまで）をコピーして、貼り付けたり、消したりします。 */
+var DOW=["日","月","火","水","木","金","土"];
+var DATA=[[12,5,6,"practice","白馬クロス","白馬","クロス"],[12,12,13,"practice","白馬クロス","白馬","クロス"],[12,14,20,"camp","美瑛クロス","美瑛","クロス"],[12,21,24,"camp","北海道ジャンプ","北海道","ジャンプ"],[12,29,31,"event","十大戦"],[12,29,30,"practice","白馬クロス","白馬","クロス"],
+[1,1,3,"event","十大戦"],[1,4,8,"camp","白馬クロス","白馬","クロス"],[1,9,10,"race","THROB TIME RACE"],[1,16,17,"practice","白馬クロス","白馬","クロス"],[1,23,24,"practice","白馬クロス","白馬","クロス"],[1,23,24,"practice","野沢ジャンプ","野沢","ジャンプ"],[1,30,31,"practice","白馬クロス","白馬","クロス"],
+[2,1,5,"camp","白馬クロス","白馬","クロス"],[2,6,7,"race","THROB TIME RACE"],[2,10,17,"event","インカレサポート"],[2,20,21,"practice","白馬クロス","白馬","クロス"],[2,27,28,"practice","白馬クロス","白馬","クロス"],
+[3,1,8,"event","東医体"],[3,6,6,"practice","白馬クロス","白馬","クロス"],[3,7,7,"race","タイムレース（開催を検討中）"],[3,13,13,"practice","白馬クロス","白馬","クロス"],[3,14,16,"event","全国公"],[3,20,21,"practice","白馬クロス","白馬","クロス"],[3,20,20,"race","ラストレース"],[3,21,21,"practice","ツアー"]];
+var SM=12,mt=document.getElementById("mt"),mc=document.getElementById("mc"),mh=document.getElementById("mh");
+function yr(m){return m<=3?2027:2026}
+function wd(m,d){return new Date(yr(m),m-1,d).getDay()}
+function lab(r){return r[5]?'<span class="a">'+r[5]+'</span><span class="b">'+r[6]+'</span>':'<span class="a">'+(r[3]==="race"?'<span class="f">'+(r[4]==="THROB TIME RACE"?"タイムレース":r[4])+'</span><span class="s">レース</span>':r[4])+'</span>'}
+function cal(){
+  var m=SM,y=yr(m),first=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate(),h="";
+  for(var i=0;i<7;i++)h+='<div class="h'+(i==0?" su":i==6?" sa":"")+'">'+DOW[i]+'</div>';
+  for(i=0;i<first;i++)h+='<div class="d z"></div>';
+  for(var d=1;d<=n;d++){
+    var w=(first+d-1)%7,t="";
+    DATA.forEach(function(r){if(r[0]==m&&d>=r[1]&&d<=r[2])t+='<span class="t '+r[3]+'">'+lab(r)+'</span>'});
+    h+='<div class="d'+(w==0?" su":w==6?" sa":"")+'"><span class="dn">'+d+'</span>'+t+'</div>';
+  }
+  var rest=(7-(first+n)%7)%7;for(i=0;i<rest;i++)h+='<div class="d z"></div>';
+  mc.innerHTML=h;mh.textContent=y+"年"+m+"月";
+  [].forEach.call(mt.children,function(b){b.classList.toggle("on",+b.getAttribute("data-m")===m)});
+}
+[12,1,2,3].forEach(function(m){var b=document.createElement("button");b.type="button";b.setAttribute("data-m",m);b.textContent=m+"月";mt.appendChild(b)});
+mt.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;SM=+b.getAttribute("data-m");cal()});
+cal();
+show("home");
+})();
+</script>
+</body></html>
