@@ -55,20 +55,12 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 
 <section class="sec" data-pg="schedule"><div class="w"><p class="eb">Schedule</p><h2>練習予定</h2>
 <div class="up"><div class="upt"><b>NEXT RACE</b><span>UPCOMING</span></div><div class="upb" id="nx"></div></div>
-<p>練習に参加したい方は，参加する日をカレンダーでタップして，その下のフォームに名前と電話番号を入力してください．</p>
+<p>練習に参加したい方は，カレンダーで日程を確認して，その下のフォームからお申し込みください．</p>
 <div class="tabs" id="mt"></div>
-<div class="lgd"><span class="practice">練習会</span><span class="camp">合宿</span><span class="race">タイムレース</span><span class="event">大会・出張</span><span class="atl">○ 参加する</span></div>
+<div class="lgd"><span class="practice">練習会</span><span class="camp">合宿</span><span class="race">タイムレース</span><span class="event">大会・出張</span></div>
 <p class="sm" id="sr" style="margin-top:10px"></p><h3 id="ch" style="font-size:1.25rem;margin:24px 0 10px"></h3>
-<div class="cal" id="cal"></div><p class="warn" id="nt" role="status"></p><div id="pn"></div>
-<div class="c h" id="vc"><h3><span class="pl o">参加申込</span>練習会に参加する</h3>
-<p class="sm">日付を1回タップ＝全日，2回目＝午前のみ，3回目＝午後のみ，4回目＝取り消しです．</p><div id="pk" style="margin:10px 0 14px"></div>
-<div class="fld"><label for="vn">お名前<span class="req">必須</span></label><input class="in" id="vn" maxlength="40" autocomplete="name" placeholder="例）白馬 太郎"></div>
-<div class="fld"><label for="vt">電話番号<span class="req">必須</span></label><input class="in" id="vt" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" placeholder="例）090-1234-5678"></div>
-<div class="fld"><span class="lb">スキーの経験（レベル）<span class="req">必須</span></span><div class="row"><label class="rad"><input type="radio" name="lv" value="未経験"><span>未経験</span></label><label class="rad"><input type="radio" name="lv" value="1〜3年"><span>1〜3年経験済み</span></label><label class="rad"><input type="radio" name="lv" value="4年以上"><span>4年以上経験済み</span></label></div></div>
-<div class="hp" aria-hidden="true"><input id="hp" tabindex="-1" autocomplete="off"></div>
-<button type="button" class="b s" id="vs">保存する</button><p class="warn" id="ve" role="status"></p><div id="vd"></div>
-<p class="sm">同じお名前・電話番号でもう一度保存すると，これから先の予定が上書きされます．取り消したいときは，お問い合わせからご連絡ください．</p></div>
-<div class="fb"><p><b>レンタルが必要な方は，こちらのフォームからお申し込みください</b><br><span class="sm">サイズなどは，このフォームでお知らせください．Googleフォームが，別のタブで開きます．</span></p><a class="b s" href="https://forms.gle/a1yRWuErCS21x8QM8" target="_blank" rel="noopener">レンタルフォームを開く</a></div></div></section>
+<div class="cal" id="cal"></div><div class="fb"><p><b>練習会に参加したい方は，こちらのフォームからお申し込みください</b><br><span class="sm">Googleフォームが，別のタブで開きます．</span></p><a class="b s" href="https://forms.gle/pgsQ1SXVnZy8Wqx27" target="_blank" rel="noopener">参加申込フォームを開く</a></div>
+<div class="fb"><p><b>レンタルが必要な方は，こちらのフォームからお申し込みください</b><br><span class="sm">サイズなどは，このフォームでお知らせください．</span></p><a class="b s" href="https://forms.gle/a1yRWuErCS21x8QM8" target="_blank" rel="noopener">レンタルフォームを開く</a></div></div></section>
 
 <section class="sec" data-pg="school"><div class="w"><p class="eb">School</p><h2>スクールメニュー</h2>
 <img class="bn" data-w="01eca6_463ef5b720fe42bd8cc6a789f6824ae8~mv2.jpeg" alt=""><p><b>TEAM THROB NORDIC SKI SCHOOL</b></p><p>2026/2027　シーズンメンバー募集</p>
@@ -108,46 +100,27 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 <section class="sec" data-pg="contact"><div class="w"><p class="eb">Contact</p><h2>お問い合わせ</h2><div class="cf"><img data-w="01eca6_557103d351964939bda04723e4d4be8a~mv2.jpeg" alt=""><form class="fm" id="fm"><div class="r2"><input class="in" name="n" placeholder="名前"><input class="in" name="e" type="email" placeholder="メールアドレス"></div><input class="in" name="s" placeholder="件名"><textarea class="in" name="m" placeholder="メッセージを入力してください"></textarea><button class="b s" type="submit">送信</button></form></div>
 <div style="margin-top:30px;text-align:center"><p><b>HAKUBA SPORTS TEAM THROB</b></p><p><a href="mailto:teamthrob2020@gmail.com">teamthrob2020@gmail.com</a></p><div class="sns"></div></div></div></section>
 </main><p class="sm w" style="padding-bottom:40px">©2020 by HAKUBA SPORTS TEAM THROB</p></div>
-<div class="bar" id="bar" hidden><i class="spin" id="bsp" hidden></i><span id="bs" role="status"></span><button type="button" class="b s m" id="brt" hidden>再試行</button></div></div>
+</div>
 <script>(()=>{
-const API="https://script.google.com/macros/s/AKfycbycESKYHx_3ZPkQvJhfvxUfdixEV_KVIy3FR_l3r_alg5gOu02zSwDDU6Wd1sht8P9O/exec",KEY="throb-visitor-2026",VER=1,MU="member.html",Y0=2026,LIVE=API.startsWith("https://");   // API に Apps Script のウェブアプリURLを貼る
+const MU="https://team-hakuba-nordic.github.io/throb-m-7k3x/",Y0=2026;   // 会員向けページ（日程の取得元）
 const FB=[[12,5,6,"practice","白馬クロス","白馬","クロス"],[12,12,13,"practice","白馬クロス","白馬","クロス"],[12,14,20,"camp","美瑛クロス","美瑛","クロス"],[12,21,24,"camp","北海道ジャンプ","北海道","ジャンプ"],[12,26,27,"practice","白馬クロス","白馬","クロス"],[12,28,28,"practice","白馬クロス","白馬","クロス"],[12,29,31,"event","十大戦"],[12,29,30,"practice","白馬クロス","白馬","クロス"],[1,1,3,"event","十大戦"],[1,4,8,"camp","白馬クロス","白馬","クロス"],[1,9,10,"race","THROB TIME RACE"],[1,16,17,"practice","白馬クロス","白馬","クロス"],[1,23,24,"practice","白馬クロス","白馬","クロス"],[1,23,24,"practice","野沢ジャンプ","野沢","ジャンプ"],[1,30,31,"practice","白馬クロス","白馬","クロス"],[2,1,5,"camp","白馬クロス","白馬","クロス"],[2,6,7,"race","THROB TIME RACE"],[2,10,17,"event","インカレサポート"],[2,20,21,"practice","白馬クロス","白馬","クロス"],[2,27,28,"practice","白馬クロス","白馬","クロス"],[3,1,8,"event","東医体"],[3,6,6,"practice","白馬クロス","白馬","クロス"],[3,7,7,"race","タイムレース（開催を検討中）"],[3,13,13,"practice","白馬クロス","白馬","クロス"],[3,14,16,"event","全国公"],[3,20,21,"practice","白馬クロス","白馬","クロス"],[3,20,20,"race","ラストレース"],[3,21,21,"practice","ツアー"]];
-const $=i=>document.getElementById(i),D=["日","月","火","水","木","金","土"],LB={practice:"練習",camp:"合宿",race:"レース",event:"大会"},NX={"":"全日","全日":"午前","午前":"午後","午後":""};
-const yr=m=>m<=3?Y0+1:Y0,wd=(m,d)=>new Date(yr(m),m-1,d).getDay(),dl=(m,d)=>m+"/"+d+"（"+D[wd(m,d)]+"）",K=(m,d,s)=>m+"/"+d+"|"+s;
+const $=i=>document.getElementById(i),D=["日","月","火","水","木","金","土"],LB={practice:"練習",camp:"合宿",race:"レース",event:"大会"};
+const yr=m=>m<=3?Y0+1:Y0,wd=(m,d)=>new Date(yr(m),m-1,d).getDay(),dl=(m,d)=>m+"/"+d+"（"+D[wd(m,d)]+"）";
 const past=(m,d)=>{const t=new Date();return new Date(yr(m),m-1,d)<new Date(t.getFullYear(),t.getMonth(),t.getDate())};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const vd=d=>Array.isArray(d)&&d.length&&d.every(r=>Array.isArray(r)&&r.length>4&&[0,1,2].every(i=>typeof r[i]=="number")&&LB[r[3]]&&typeof r[4]=="string");
-let DATA=FB,fresh=0,busy=0,bt,last=0;const S={m:12,p:null},sel={};
+let DATA=FB,last=0,sm=12;
 try{const c=JSON.parse(localStorage.tpd||"null");vd(c)&&(DATA=c)}catch(e){}
 const en=(m,d)=>DATA.filter(r=>r[0]==m&&r[1]<=d&&d<=r[2]);
-const acts=(m,d)=>{const o=[];en(m,d).forEach(r=>{if(r[3]!="practice"&&r[3]!="camp")return;const s=r[6]||"クロス",a=o.find(x=>x.s==s);a?a.n.includes(r[4])||(a.n+="／"+r[4]):o.push({s,n:r[4]})});return o};
-const keys=()=>Object.keys(sel).sort((a,b)=>{const f=k=>{const[x,y]=k.split("|")[0].split("/");return new Date(yr(+x),x-1,+y)};return f(a)-f(b)||(a<b?-1:1)});
-const ao=k=>{const[d,s]=k.split("|"),[m,dd]=d.split("/");return acts(+m,+dd).find(x=>x.s==s)};
 const chip=(r,dup)=>{const t=r[5],f=t?`<i class=l1>${esc(r[5])}</i><i class=l2>${esc(r[6])}</i>`:esc(r[4]);return`<span class="ct ${r[3]}${t?" t2":""}${dup?" dup":""}"><i class=cx>${f}</i><i class=cc>${t?f:r[3]=="event"||r[3]=="practice"?esc(r[4]):LB[r[3]]}</i></span>`};
-const bd=(m,d,a)=>{let h="";a.forEach(x=>{const v=sel[K(m,d,x.s)];if(v)h+=`<i class=bg>○${a.length>1?x.s=="ジャンプ"?"ジ":"ク":""}${v=="全日"?"終日":v}</i>`});return h?`<span class=bgs>${h}</span>`:""};
-function R(){const m=S.m,y=yr(m),f=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate(),t=new Date();let h=D.map((w,i)=>`<div class="h${i==0?" su":i==6?" sa":""}">${w}</div>`).join("")+"<div class=e></div>".repeat(f);
-for(let d=1;d<=n;d++){const w=(f+d-1)%7,es=en(m,d);let c="d"+(w==0?" su":w==6?" sa":"")+(t.getFullYear()==y&&t.getMonth()==m-1&&t.getDate()==d?" td":"");
-if(!es.length){h+=`<div class="${c}"><b>${d}</b></div>`;continue}
-const sn={};let tg="";es.forEach(r=>{const k=r[5]?r[5]+r[6]:r[3];tg+=chip(r,sn[k]);sn[k]=1});const a=acts(m,d);
-c+=(a.some(x=>sel[K(m,d,x.s)])?" at":"")+(S.p==m+"/"+d?" sl":"")+(past(m,d)?" ps":"")+(a.length?"":" ns");
-h+=`<button type=button class="${c}" data-d=${d} aria-label="${m}月${d}日 ${D[w]}曜日 ${esc(es.map(r=>r[4]).join("，"))}"><b>${d}</b><span class=tg>${tg}</span>${bd(m,d,a)}</button>`}
+function R(){const m=sm,y=yr(m),f=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate(),t=new Date();let h=D.map((w,i)=>`<div class="h${i==0?" su":i==6?" sa":""}">${w}</div>`).join("")+"<div class=e></div>".repeat(f);
+for(let d=1;d<=n;d++){const w=(f+d-1)%7,es=en(m,d);let c="d"+(w==0?" su":w==6?" sa":"")+(t.getFullYear()==y&&t.getMonth()==m-1&&t.getDate()==d?" td":"")+(es.length&&past(m,d)?" ps":"");
+const sn={};let tg="";es.forEach(r=>{const k=r[5]?r[5]+r[6]:r[3];tg+=chip(r,sn[k]);sn[k]=1});
+h+=`<div class="${c}"><b>${d}</b><span class=tg>${tg}</span></div>`}
 $("cal").innerHTML=h+"<div class=e></div>".repeat((7-(f+n)%7)%7);$("ch").textContent=y+"年"+m+"月";[...$("mt").children].forEach(b=>b.setAttribute("aria-selected",+b.dataset.m==m))}
-function P(){const p=$("pn");p.innerHTML="";if(!S.p)return;const[m,d]=S.p.split("/").map(Number),a=acts(m,d);if(a.length<2)return;p.innerHTML=`<div class="c"><h3>${dl(m,d)}</h3><p class=q>参加する種目をタップ．押すたびに「全日 → 午前のみ → 午後のみ → 取り消し」と変わります．</p><div class=row>`+a.map(x=>{const v=sel[S.p+"|"+x.s]||"";return`<button type=button class=chip data-s="${esc(x.s)}" aria-pressed=${!!v}>${esc(x.n)}：${v?v=="全日"?v:v+"のみ":"参加しない"}</button>`}).join("")+"</div></div>"}
-function L(){const ks=keys();$("pk").innerHTML=ks.length?`<p class=lb>選んだ日（${ks.length}件）</p><ul>`+ks.map(k=>{const[d,s]=k.split("|"),[m,dd]=d.split("/"),a=ao(k),v=sel[k];return`<li><span>${dl(+m,+dd)}　${esc(a?a.n:s)}　${v=="全日"?v:v+"のみ"}</span><button type=button class=x data-x="${esc(k)}">外す</button></li>`}).join("")+"</ul>":"<p class=sm>まだ日が選ばれていません．カレンダーの日をタップしてください．</p>"}
-const A=()=>{R();P();L()},nt=t=>$("nt").textContent=t||"",cy=k=>{const n=NX[sel[k]||""];n?sel[k]=n:delete sel[k]};
-function tap(m,d){nt();const a=acts(m,d);if(!a.length){S.p=null;nt("大会・出張の日は選べません．")}else if(past(m,d))nt("過ぎた日は選べません．");else if(a.length==1){S.p=null;cy(K(m,d,a[0].s))}else{const k=m+"/"+d;S.p=S.p==k?null:k}A()}
 function NR(){const t=new Date(),T=new Date(t.getFullYear(),t.getMonth(),t.getDate());let b=null;DATA.forEach(r=>{if(r[3]!="race")return;const s=new Date(yr(r[0]),r[0]-1,r[1]);if(new Date(yr(r[0]),r[0]-1,r[2])<T)return;if(!b||s<b.s)b={r,s}});$("nx").innerHTML=b?`<p class=big>${b.r[2]>b.r[1]?dl(b.r[0],b.r[1])+"〜"+b.r[2]+"（"+D[wd(b.r[0],b.r[2])]+"）":dl(b.r[0],b.r[1])}</p><p>${esc(b.r[4])}</p>`:"<p class=big>準備中</p><p>次のイベントの情報は，準備ができ次第お知らせします．</p>"}
-const api=(a,b,p)=>{const c=new AbortController(),tm=setTimeout(()=>c.abort(),6e4);return(p?fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({key:KEY,action:a,...b}),signal:c.signal}):fetch(API+"?action="+a+"&key="+KEY,{signal:c.signal})).then(r=>{clearTimeout(tm);return r.json()}).then(j=>{if(!j||!j.ok)throw Error(j&&j.error||"エラーが発生しました．");return j}).catch(e=>{clearTimeout(tm);throw Error(e.name=="AbortError"?"通信がタイムアウトしました．":e instanceof TypeError||e.name=="SyntaxError"?"通信に失敗しました．":e.message)})};
-const bar=(k,t,a)=>{const b=$("bar");b.hidden=0;b.className="bar "+k;$("bs").textContent=t;$("bsp").hidden=k!="busy";$("brt").hidden=k!="fail";clearTimeout(bt);if(a)bt=setTimeout(()=>b.hidden=1,4e3)};
 const src=o=>$("sr").textContent=o?`日程は会員ページの最新版と同期しています（${new Date(last).toTimeString().slice(0,5)} 更新）．`:"最新の日程を取得できなかったため，保存済みの日程を表示しています．";
-function sync(){if(!LIVE||!fresh)return;const it=[],mp={};DATA.forEach(r=>{if(r[3]!="practice"&&r[3]!="camp")return;const s=r[6]||"クロス";for(let d=r[1];d<=r[2];d++){const k=r[0]+"/"+d+"|"+s;if(mp[k]){mp[k].name.includes(r[4])||(mp[k].name+="／"+r[4]);continue}it.push(mp[k]={date:r[0]+"/"+d,sport:s,name:r[4]})}});const g=JSON.stringify(it);try{if(sessionStorage.tps==g)return}catch(e){}api("sync",{items:it},1).then(j=>{if(j.ver==VER)try{sessionStorage.tps=g}catch(e){}}).catch(()=>{})}
-function load(){fetch(MU,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(h=>{const d=JSON.parse(h.match(/var\s+THROB_DATA\s*=\s*(\[[\s\S]*?\])\s*;/)[1]);if(!vd(d))throw 0;DATA=d;fresh=1;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);let c=0;Object.keys(sel).forEach(k=>ao(k)||(delete sel[k],c=1));A();NR();c&&nt("日程が更新されたため，選んでいた日の一部を外しました．");sync()}).catch(()=>{fresh=0;src(0)})}
-const V=i=>$(i).value.trim(),ve=t=>$("ve").textContent=t||"";
-function save(){ve();$("vd").innerHTML="";if(busy||$("hp").value)return;const it=keys().map(k=>{const[d,s]=k.split("|"),a=ao(k);return{date:d,sport:s,name:a?a.n:"",slot:sel[k]}}),n=V("vn"),t=V("vt"),l=document.querySelector("[name=lv]:checked"),dg=t.replace(/\D/g,"");
-if(!it.length)return ve("参加する日を，カレンダーでタップして選んでください．");if(!n)return ve("お名前を入力してください．");if(dg.length<10||dg.length>15)return ve("電話番号を確認してください（ハイフンはあってもなくても大丈夫です）．");if(!l)return ve("スキーの経験（レベル）を選んでください．");if(!LIVE)return ve("お試しモードです（送信先が未設定のため，保存されません）．");
-try{localStorage.tpm=JSON.stringify([n,t,l.value])}catch(e){}
-busy=1;bar("busy","保存中です．終わるまで画面を閉じないでください．");
-api("register",{name:n,phone:t,level:l.value,hp:"",items:it},1).then(j=>{busy=0;if(j.ver!=VER)return bar("fail","Apps Script が古いままです．最新のコードで再デプロイしてください．");bar("ok","✓ 保存しました．閉じて大丈夫です．",1);$("vd").innerHTML=`<div class=done>${esc(n)} さんの参加予定を${j.saved}件保存しました．内容を変えるときは，選び直してもう一度保存してください（上書きされます）．</div>`}).catch(e=>{busy=0;bar("fail","保存できていません．"+e.message+" 電波を確認して「再試行」を押してください．")})}
+function load(){fetch(MU,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(h=>{const d=JSON.parse(h.match(/var\s+THROB_DATA\s*=\s*(\[[\s\S]*?\])\s*;/)[1]);if(!vd(d))throw 0;DATA=d;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);R();NR()}).catch(()=>src(0))}
 /* ページ切り替え・ブログ */
 const PG=[...document.querySelectorAll("[data-pg]")],NV=[...document.querySelectorAll(".ls a")],BP=[...document.querySelectorAll(".post")],BI=$("bi"),pt=p=>p.querySelector("h3").textContent.trim();
 function sw(id,sc){let f=null;BP.forEach(p=>{const o=p.id==id;p.classList.toggle("on",o);if(o)f=p});BI.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.dataset.p==id));if(f){$("bn").textContent="表示中："+pt(f);sc&&setTimeout(()=>f.scrollIntoView({behavior:"smooth"}),30)}}
@@ -161,15 +134,9 @@ const SN=[["https://www.youtube.com/@teamthrob","YouTube",'<rect x="2.5" y="5.5"
 document.querySelectorAll(".sns").forEach(e=>e.innerHTML=SN.map(([u,n,p])=>`<a href="${u}" target=_blank rel=noopener><i><svg viewBox="0 0 24 24">${p}</svg></i>${n}</a>`).join(""));
 $("fm").onsubmit=e=>{e.preventDefault();const f=e.target;location.href="mailto:teamthrob2020@gmail.com?subject="+encodeURIComponent(f.s.value)+"&body="+encodeURIComponent("名前："+f.n.value+"\nメール："+f.e.value+"\n\n"+f.m.value)};
 $("mt").innerHTML=[12,1,2,3].map(m=>`<button type=button class=tab data-m=${m}>${m}月</button>`).join("");
-$("mt").onclick=e=>{const b=e.target.closest("button");if(b){S.m=+b.dataset.m;S.p=null;A()}};
-$("cal").onclick=e=>{const b=e.target.closest("button[data-d]");if(b){const d=b.dataset.d;tap(S.m,+d);const f=$("cal").querySelector(`[data-d="${d}"]`);f&&f.focus()}};
-$("pn").onclick=e=>{const b=e.target.closest("[data-s]");if(b&&S.p){cy(S.p+"|"+b.dataset.s);A()}};
-$("pk").onclick=e=>{const b=e.target.closest("[data-x]");if(b){delete sel[b.dataset.x];A()}};
-$("vs").onclick=$("brt").onclick=save;
-addEventListener("beforeunload",e=>{if(busy){e.preventDefault();e.returnValue=""}});
-try{const[a,b,c]=JSON.parse(localStorage.tpm||"[]");$("vn").value=a||"";$("vt").value=b||"";const r=[...document.getElementsByName("lv")].find(x=>x.value==c);r&&(r.checked=1)}catch(e){}
+$("mt").onclick=e=>{const b=e.target.closest("button");if(b){sm=+b.dataset.m;R()}};
 /* 起動 */
-const cm=new Date().getMonth()+1;S.m=[12,1,2,3].includes(cm)?cm:12;$("sr").textContent="最新の日程を確認しています…";A();NR();load();setInterval(load,3e5);
+const cm=new Date().getMonth()+1;sm=[12,1,2,3].includes(cm)?cm:12;$("sr").textContent="最新の日程を確認しています…";R();NR();load();setInterval(load,3e5);
 document.onvisibilitychange=()=>!document.hidden&&Date.now()-last>6e4&&load();
 const h=location.hash.slice(1);show(h&&(PG.some(p=>p.dataset.pg==h)||h.startsWith("blog-"))?h:"home");
 })()</script></body></html>
