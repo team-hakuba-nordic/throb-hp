@@ -54,11 +54,13 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 .tm{border:1px solid var(--line);border-top:4px solid var(--edge);background:var(--panel);padding:12px 14px;margin:10px 0}
 .sm,.sm p{font-size:.88rem}
 .sm p.note{font-size:.8rem}
-.post{border:1px solid var(--line);border-top:4px solid var(--edge);padding:14px 16px;background:var(--panel)}
+.post{border:1px solid var(--line);border-top:4px solid var(--edge);padding:14px 16px;background:var(--panel);margin:0 0 16px}
+.post:last-child{margin-bottom:0}
 .pt{font-size:1.15rem;margin-bottom:6px}
 .post.m{display:flex;align-items:center;gap:8px}
 .av{width:28px;height:28px;border-radius:50%;object-fit:cover}
-.pi{display:block;width:100%;max-width:420px;height:auto;margin:12px 0;border:1px solid var(--line)}
+.pi{display:block;width:100%;max-width:760px;height:auto;margin:12px 0 6px;border:1px solid var(--line)}
+.pcap{color:var(--muted);font-size:.82rem;margin:0 0 12px}
 .post.m{color:var(--muted);font-size:.8rem;margin:6px 0 12px}
 .post p{font-size:.9rem}
 .note{color:var(--muted);font-size:.82rem}
@@ -169,7 +171,7 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 
 <div data-pg="home" class="sec sm"><div class="w"><h2>スタッフコーチ</h2>
 <p class="note">皆さんの目標に到達できるようにコーチが全力でサポートします</p>
-<div class="coach"><img src="https://static.wixstatic.com/media/01eca6_6770cbad9e7a4d8db193b1faa7f9eb2e~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_6770cbad9e7a4d8db193b1faa7f9eb2e~mv2.jpeg" alt=""><div><div class="r">CEO / coach</div><h3>上村亮介 <span class="e">RYOSUKE KAMIMURA</span></h3><p>クロスカントリースキーからコンバインドに転向。22歳からジャンプを始め、3年目で全日本選手権5位という結果を出す。後半のクロスカントリースキーはトップタイムを常に記録。全日本チームのコーチの経験も活かし、体の動き作りからスキーの動きまで、皆様の目標に向けて共に練習していきましょう。</p></div></div>
+<div class="coach"><img src="https://static.wixstatic.com/media/01eca6_6770cbad9e7a4d8db193b1faa7f9eb2e~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_6770cbad9e7a4d8db193b1faa7f9eb2e~mv2.jpeg" alt=""><div><div class="r">代表 / coach</div><h3>上村亮介 <span class="e">RYOSUKE KAMIMURA</span></h3><p>クロスカントリースキーからコンバインドに転向。22歳からジャンプを始め、3年目で全日本選手権5位という結果を出す。後半のクロスカントリースキーはトップタイムを常に記録。全日本チームのコーチの経験も活かし、体の動き作りからスキーの動きまで、皆様の目標に向けて共に練習していきましょう。</p></div></div>
 <div class="coach"><div style="width:130px;flex:none"></div><div><div class="r">manager / coach</div><h3>永峯寿樹 <span class="e">HISAKI NAGAMINE</span></h3><p>元コンバインドナショナルチーム。ジャンプが得意なことからスペシャルジャンプに転向。コンバインド時代ではジャンプでトップ通過を数多く記録。スキーが好きな気持ちは誰にも負けない。ジャンプ、クロスカントリースキー共にトップレベルの指導をお届けします。</p></div></div>
 <div class="coach"><img src="takai.jpg" alt="髙井崚"><div><div class="r">player / coach</div><h3>髙井崚 <span class="e">RYO TAKAI</span></h3><p>学生からスキーを始め、現在6年目、学生スキーヤーの気持ちは誰よりも知っている。レッスンの内容もわかりやすく好評である。</p></div></div>
 <!-- 渡邉さんの紹介です。文章を直すときは、日本語の部分だけを書き換えてください。写真は watanabe.jpg です。 -->
@@ -291,6 +293,29 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 
 <!-- ================ ブログ ================ -->
 <div id="blog" data-pg="blog" class="sec"><div class="w"><h2>THROB blog</h2>
+<!-- ▼ ブログ記事ここから：新しい記事は一番上に追加します（古い記事は下へ） -->
+<!-- ブログ更新用テンプレート（このコメント自体は表示されません）
+新しい記事は、下の形で「ブログ記事ここから」の直下に追加します。
+写真がない記事は <img class="pi" ...> の行を消します。写真はWixメディア等のURL、または同じフォルダのファイル名を src に入れます。
+
+<div class="post"><h3 class="pt">タイトル</h3>
+<div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　◯月◯日　読了時間: ◯分</span></div>
+<p>本文1段落目</p>
+<img class="pi" src="写真URL" alt="">
+<p>本文2段落目</p>
+<p>THROB代表上村</p></div>
+-->
+<div class="post"><h3 class="pt">2026冬期シーズンスタート</h3>
+<div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　12月7日　読了時間: 1分</span></div>
+<p>いよいよ、2026冬期シーズンがスタートしました。</p>
+<img class="pi" src="blog-2026-winter-start.jpg" alt="白馬練習会で雪上に集まるTHROBの選手たち" width="1400" height="1050" loading="lazy">
+<p class="pcap">白馬練習会の様子</p>
+<p>12月5日・6日の白馬練習会を皮切りに、THROBの冬が本格的に動き出しました。シーズンの始まりは、雪上での感覚を取り戻しながら、基本動作やフォームを丁寧に確認していく大切な時期です。初日から集中した練習となり、冬シーズンへの高揚感を感じるスタートになりました。</p>
+<p>今シーズンも、クロスカントリースキーとスキージャンプを通して、一人ひとりが目標に向かって挑戦できる環境を作っていきます。初めての方は雪の楽しさを感じながら基礎を身につけ、競技を目指す方はレースに向けた体づくりと技術向上を積み重ねていきましょう。</p>
+<p>この後は、12月12日・13日の白馬練習会、12月14日から20日の美瑛合宿、年末の白馬練習会へと続きます。寒さが増す時期ですので、体調管理と用具の準備を整えて、最高の冬にしていきましょう。</p>
+<p>THROBの挑戦はここからです。今シーズンも「感動と躍動」を共に共有していきましょう。皆さまのご参加と応援を、よろしくお願いいたします。</p>
+<p><a class="btn" href="#schedule">練習予定を見る</a></p>
+<p>THROB代表上村</p></div>
 <div class="post"><h3 class="pt">2025/2026シーズン終了のお知らせ</h3>
 <div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　3月28日　読了時間: 2分</span></div>
 <p>今シーズンも無事に終えることができました。</p>
@@ -305,6 +330,7 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 <p>本当にありがとうございました。</p>
 <img class="pi" src="https://static.wixstatic.com/media/01eca6_4d156e0f411745699e7885a3b6fc1750~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_4d156e0f411745699e7885a3b6fc1750~mv2.jpeg" alt="">
 <p>THROB代表上村</p></div>
+<!-- ▲ ブログ記事ここまで -->
 </div></div>
 
 <!-- ================ スポンサー ================ -->
@@ -403,7 +429,7 @@ document.getElementById("fm").addEventListener("submit",function(e){
    種類: practice=練習会 / camp=合宿 / race=タイムレース / event=大会・出張
    予定を足す・消すときは、1行ごと（カンマまで）をコピーして、貼り付けたり、消したりします。 */
 var DOW=["日","月","火","水","木","金","土"];
-var DATA=[[12,5,6,"practice","白馬クロス","白馬","クロス"],[12,12,13,"practice","白馬クロス","白馬","クロス"],[12,14,20,"camp","美瑛クロス","美瑛","クロス"],[12,21,24,"camp","北海道ジャンプ","北海道","ジャンプ"],[12,26,27,"practice","白馬クロス","白馬","クロス"],[12,29,31,"event","十大戦"],[12,29,30,"practice","白馬クロス","白馬","クロス"],
+var DATA=[[12,5,6,"practice","白馬クロス","白馬","クロス"],[12,12,13,"practice","白馬クロス","白馬","クロス"],[12,14,20,"camp","美瑛クロス","美瑛","クロス"],[12,21,24,"camp","北海道ジャンプ","北海道","ジャンプ"],[12,26,27,"practice","白馬クロス","白馬","クロス"],[12,28,28,"practice","白馬クロス","白馬","クロス"],[12,29,31,"event","十大戦"],[12,29,30,"practice","白馬クロス","白馬","クロス"],
 [1,1,3,"event","十大戦"],[1,4,8,"camp","白馬クロス","白馬","クロス"],[1,9,10,"race","THROB TIME RACE"],[1,16,17,"practice","白馬クロス","白馬","クロス"],[1,23,24,"practice","白馬クロス","白馬","クロス"],[1,23,24,"practice","野沢ジャンプ","野沢","ジャンプ"],[1,30,31,"practice","白馬クロス","白馬","クロス"],
 [2,1,5,"camp","白馬クロス","白馬","クロス"],[2,6,7,"race","THROB TIME RACE"],[2,10,17,"event","インカレサポート"],[2,20,21,"practice","白馬クロス","白馬","クロス"],[2,27,28,"practice","白馬クロス","白馬","クロス"],
 [3,1,8,"event","東医体"],[3,6,6,"practice","白馬クロス","白馬","クロス"],[3,7,7,"race","タイムレース（開催を検討中）"],[3,13,13,"practice","白馬クロス","白馬","クロス"],[3,14,16,"event","全国公"],[3,20,21,"practice","白馬クロス","白馬","クロス"],[3,20,20,"race","ラストレース"],[3,21,21,"practice","ツアー"]];
