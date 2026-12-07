@@ -61,6 +61,22 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 .av{width:28px;height:28px;border-radius:50%;object-fit:cover}
 .pi{display:block;width:100%;max-width:760px;height:auto;margin:12px 0 6px;border:1px solid var(--line)}
 .pcap{color:var(--muted);font-size:.82rem;margin:0 0 12px}
+.bintro{color:var(--muted);font-size:.9rem;margin:0 0 12px}
+.bindex{display:grid;gap:10px;margin:14px 0 24px}
+.bitem{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--edge);padding:12px 14px}
+.bitem:hover,.bitem.on{border-color:var(--accent)}
+.bitem.on{border-left-color:var(--accent);background:var(--ice)}
+.bdate{flex:none;color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:.04em;padding-top:2px;white-space:nowrap}
+.bbody{display:block;min-width:0}
+.btitle{display:block;font-weight:800;font-size:1.02rem;line-height:1.45}
+.bex{display:block;color:var(--muted);font-size:.88rem;line-height:1.6;margin-top:2px}
+.bmeta{display:block;color:var(--accent);font-size:.82rem;font-weight:700;margin-top:5px}
+.bdetailtitle{font-size:1.05rem;margin:0 0 4px;padding-left:10px;border-left:5px solid var(--accent)}
+.bnote{color:var(--muted);font-size:.85rem;margin:0 0 10px}
+.blog-js .post{display:none}
+.blog-js .post.on{display:block}
+.bback{margin-top:16px}
+@media(max-width:560px){.bitem{gap:10px;padding:11px 12px}.bdate{font-size:.8rem}.btitle{font-size:.98rem}}
 .post.m{color:var(--muted);font-size:.8rem;margin:6px 0 12px}
 .post p{font-size:.9rem}
 .note{color:var(--muted);font-size:.82rem}
@@ -293,19 +309,24 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 
 <!-- ================ ブログ ================ -->
 <div id="blog" data-pg="blog" class="sec"><div class="w"><h2>THROB blog</h2>
+<p class="bintro">最新記事から順に掲載しています。タイトルを押すと、その記事が下に開きます。</p>
+<div id="blogIndex" class="bindex" aria-label="ブログ記事一覧"></div>
+<h3 class="bdetailtitle">記事</h3>
+<p class="bnote" id="blogNow">最新記事を表示しています。</p>
 <!-- ▼ ブログ記事ここから：新しい記事は一番上に追加します（古い記事は下へ） -->
 <!-- ブログ更新用テンプレート（このコメント自体は表示されません）
 新しい記事は、下の形で「ブログ記事ここから」の直下に追加します。
+日付・タイトル一覧は、記事ブロックの data-date / data-read / data-excerpt とタイトルから自動で作られます。
 写真がない記事は <img class="pi" ...> の行を消します。写真はWixメディア等のURL、または同じフォルダのファイル名を src に入れます。
 
-<div class="post"><h3 class="pt">タイトル</h3>
+<div class="post" id="post-YYYYMMDD-english" data-date="YYYY.MM.DD" data-read="◯分" data-excerpt="一覧に出る短い紹介文"><h3 class="pt">タイトル</h3>
 <div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　◯月◯日　読了時間: ◯分</span></div>
 <p>本文1段落目</p>
 <img class="pi" src="写真URL" alt="">
 <p>本文2段落目</p>
 <p>THROB代表上村</p></div>
 -->
-<div class="post"><h3 class="pt">2026冬期シーズンスタート</h3>
+<div class="post" id="post-2026-winter-start" data-date="2026.12.07" data-read="1分" data-excerpt="12月5日・6日の白馬練習会を皮切りに、THROBの冬が本格的に動き出しました。"><h3 class="pt">2026冬期シーズンスタート</h3>
 <div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　12月7日　読了時間: 1分</span></div>
 <img class="pi" src="IMG_7253.JPG" alt="白馬練習会で雪上に集まるTHROBの選手たち" width="1400" height="1050" loading="lazy">
 <p class="pcap">白馬練習会の様子</p>
@@ -316,7 +337,7 @@ h3{margin:0;font-size:1rem;line-height:1.4}
 <p>THROBの挑戦はここからです。今シーズンも「感動と躍動」を共に共有していきましょう。皆さまのご参加と応援を、よろしくお願いいたします。</p>
 <p><a class="btn" href="#schedule">練習予定を見る</a></p>
 <p>THROB代表上村</p></div>
-<div class="post"><h3 class="pt">2025/2026シーズン終了のお知らせ</h3>
+<div class="post" id="post-2026-season-end" data-date="2026.03.28" data-read="2分" data-excerpt="今シーズンも無事に終えることができました。振り返ると、本当にたくさんのドラマがありました。"><h3 class="pt">2025/2026シーズン終了のお知らせ</h3>
 <div class="m"><img class="av" src="https://lh3.googleusercontent.com/a-/AOh14Gg1eMOckaukHo2DJsd4gQoeGmUyUjPQVaZOoM6j%3Ds96-c" alt="" onerror="this.style.display='none'"><span>HAKUBA SPORTS TEAM THROB　3月28日　読了時間: 2分</span></div>
 <p>今シーズンも無事に終えることができました。</p>
 <img class="pi" src="https://static.wixstatic.com/media/01eca6_2be06dd3e6354db396720f0e35edf193~mv2.jpeg/v1/fit/w_900,h_900,q_80,enc_auto/01eca6_2be06dd3e6354db396720f0e35edf193~mv2.jpeg" alt="">
@@ -409,9 +430,12 @@ var m=document.getElementById("top"),
     P=document.querySelectorAll("[data-pg]"),
     N=document.querySelectorAll("nav a");
 function show(n){
+  var bp=n&&n.indexOf("blog-")===0?document.getElementById("post-"+n.slice(5)):null;
+  if(bp)n="blog";
   for(var i=0;i<P.length;i++){P[i].classList.toggle("off",P[i].getAttribute("data-pg")!==n);}
   for(var j=0;j<N.length;j++){N[j].classList.toggle("on",N[j].getAttribute("href")==="#"+n);}
   m.style.scrollBehavior="auto";m.scrollTop=0;m.style.scrollBehavior="";
+  if(bp)selectPost(bp.id,true);
 }
 document.addEventListener("click",function(e){
   var a=e.target.closest&&e.target.closest('a[href^="#"]');
@@ -419,6 +443,36 @@ document.addEventListener("click",function(e){
   e.preventDefault();
   show(a.getAttribute("href").slice(1));
 });
+/* ===== ブログ一覧（日付・タイトル） =====
+   記事ブロック（.post）の data-date / data-read / data-excerpt とタイトルから一覧を自動生成します。
+   新しい記事を足すときは、記事ブロックを1つ追加するだけで一覧にも出ます。 */
+var blogSec=document.getElementById("blog"),
+    blogIndex=document.getElementById("blogIndex"),
+    blogPosts=blogSec?blogSec.querySelectorAll(".post"):[];
+function postTitle(p){var t=p.querySelector(".pt");return t?t.textContent.trim():"";}
+function selectPost(id,scroll){
+  var found=null;
+  for(var i=0;i<blogPosts.length;i++){var on=blogPosts[i].id===id;blogPosts[i].classList.toggle("on",on);if(on)found=blogPosts[i];}
+  var items=blogIndex?blogIndex.querySelectorAll(".bitem"):[];
+  for(var j=0;j<items.length;j++){var cur=items[j].getAttribute("data-post")===id;items[j].classList.toggle("on",cur);if(cur)items[j].setAttribute("aria-current","true");else items[j].removeAttribute("aria-current");}
+  var now=document.getElementById("blogNow");if(now&&found)now.textContent="表示中："+postTitle(found);
+  if(scroll&&found){setTimeout(function(){found.scrollIntoView({behavior:"smooth",block:"start"});},30);}
+}
+if(blogSec&&blogIndex&&blogPosts.length){
+  blogSec.classList.add("blog-js");
+  var bh="";
+  for(var bi=0;bi<blogPosts.length;bi++){
+    var bp2=blogPosts[bi];
+    if(!bp2.id)bp2.id="post-"+(bi+1);
+    var bdate=bp2.getAttribute("data-date")||"",bread=bp2.getAttribute("data-read")||"",bex=bp2.getAttribute("data-excerpt")||"";
+    bh+='<a class="bitem" href="#blog-'+bp2.id.slice(5)+'" data-post="'+bp2.id+'"><span class="bdate">'+bdate+'</span><span class="bbody"><span class="btitle">'+postTitle(bp2)+'</span>'+(bex?'<span class="bex">'+bex+'</span>':'')+'<span class="bmeta">'+(bread?'読了時間: '+bread+'　':'')+'記事を読む →</span></span></a>';
+    var back=document.createElement("p");back.className="bback";back.innerHTML='<a class="btn l" href="#blog">記事一覧に戻る</a>';bp2.appendChild(back);
+  }
+  blogIndex.innerHTML=bh;
+  selectPost(blogPosts[0].id,false);
+  var initialPost=location.hash&&location.hash.indexOf("#blog-")===0?document.getElementById("post-"+location.hash.slice(6)):null;
+  if(initialPost){show("blog");selectPost(initialPost.id,true);}
+}
 document.getElementById("fm").addEventListener("submit",function(e){
   e.preventDefault();
   var f=e.target,b="名前："+f.n.value+"\nメール："+f.e.value+"\n\n"+f.m.value;
