@@ -107,6 +107,24 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 
 <section class="sec" id="blog" data-pg="blog"><div class="w"><p class="eb">Blog</p><h2>THROB blog</h2><p class="sm">最新記事から順に掲載しています。タイトルを押すと、その記事が下に開きます。</p><div id="bi"></div><h3 style="font-size:1.05rem;padding-left:10px;border-left:5px solid var(--ac)">記事</h3><p class="sm" id="bn" style="margin-bottom:10px"></p>
 <!-- 新しい記事は，下の形で一番上に足します：<div class="post" id="post-英数字" data-date="YYYY.MM.DD" data-read="◯分" data-excerpt="一覧の短い紹介文"><h3>タイトル</h3><p class="m">HAKUBA SPORTS TEAM THROB　◯月◯日　読了時間: ◯分</p><p>本文</p><img class="pi" src="写真URL" alt="写真の内容を短く書く"><p>THROB代表上村</p></div> -->
+<div class="post" id="post-2026-biei" data-date="2026.12.22" data-read="2分" data-excerpt="40名を超える選手が集まった北海道・美瑛。起伏のある新コースで、技術練習から最終日のタイムレースまで、7日間を振り返ります。">
+<h3>北海道・美瑛合宿を終えて｜日に日に変わっていく選手たちの滑り</h3>
+<p class="m">HAKUBA SPORTS TEAM THROB　12月22日　読了時間: 2分</p>
+<a href="https://team-hakuba-nordic.github.io/throb-hp/IMG_7919.jpeg" target="_blank" rel="noopener" style="display:block;width:100%;max-width:min(540px,57vh);margin:20px auto" aria-label="美瑛合宿の写真を新しいタブで開く"><img class="pi" src="https://team-hakuba-nordic.github.io/throb-hp/IMG_7919.jpeg" width="3672" height="4896" style="width:100%;height:auto;margin:0;box-sizing:border-box" alt="2026年12月、北海道美瑛町でのクロスカントリースキー合宿" loading="lazy" decoding="async"></a>
+<p>皆さん、こんにちは！ HAKUBA THROB SPORTS代表の上村です。</p>
+<p>12月14日から20日までの7日間、北海道美瑛町でクロスカントリースキーの合宿を行いました。今回は40名を超える選手が参加してくれました！</p>
+<p>今回の合宿で私が一番うれしかったのは、選手たちが「なぜこの練習をするのか」を理解して、技術練習にじっくり取り組んでくれたことです。</p>
+<h4 class="hh">スピードを上げたときに、同じ滑りができるか？</h4>
+<p>ゆっくり滑っているときにはできていた動きが、ペースを上げると急に難しくなる。クロスカントリースキーをやっていると、そんな経験があると思います。</p>
+<p>美瑛で今年新設されたコースは起伏に富んでいて、上りを終えたところでもうひと踏ん張りしたいときや、下りで得たスピードを次の上りにつなげたいときに、どんな滑りをするかが問われます。</p>
+<p>今回は技術練習から始めて、徐々にスピードを上げていきました。毎日選手たちの滑りを見ていると、前の日に練習したことが、翌日には少しずつ滑りの中に表れてくるんです。指導している私も、日に日に変わっていく姿を見るのが楽しみでした！</p>
+<h4 class="hh">最終日はタイムレース！</h4>
+<p>合宿の締めくくりは、タイムレースです。選手の皆さん、苦しくなってきたとき、練習してきた動きをどこまで出せましたか？</p>
+<p>時計を見て一喜一憂した人もいると思います。ぜひ、コースのどこで気持ちよくスピードに乗れたのか、逆にどこで滑りが崩れたのかも思い出してみてください。次の練習で意識したいことが一つ見つかれば、このタイムレースをやった意味があると思います。</p>
+<p>そして、美瑛の雪質は最高でした！ 毎朝、きれいに整備されたコースで練習を始められることが、本当にありがたかったです。毎日コースを整備してくださった皆さま、ありがとうございました。</p>
+<p>参加してくれた選手の皆さん、7日間お疲れさまでした！ 次に会うとき、皆さんの滑りがどう変わっているのか、今から楽しみにしています！</p>
+<p>THROB代表　上村</p>
+</div>
 <div class="post" id="post-2026-introduction" data-date="2026.12.18" data-read="3分" data-excerpt="代表の上村です。白馬を拠点に活動するTHROBの紹介と、ノルディックスキーに込める想いをお話しします。"><h3>はじめまして！HAKUBA THROB SPORTSです！</h3><p class="m">HAKUBA SPORTS TEAM THROB　12月18日　読了時間: 3分</p>
   <p>皆さん、はじめまして！</p>
   <p>合同会社 HAKUBA THROB SPORTS代表の上村です。</p>
@@ -218,3 +236,6 @@ const cm=new Date().getMonth()+1;sm=[12,1,2,3].includes(cm)?cm:12;$("sr").textCo
 document.onvisibilitychange=()=>!document.hidden&&Date.now()-last>6e4&&load();
 const h=location.hash.slice(1);show(h&&(PG.some(p=>p.dataset.pg==h)||h.startsWith("blog-"))?h:"home");
 })()</script></body></html>
+
+
+
