@@ -32,6 +32,14 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 .in{display:block;width:100%;min-height:44px;padding:.3em .8em;font:inherit;font-size:1rem;color:var(--fg);background:var(--bg);border:1px solid var(--ln);border-radius:8px}textarea.in{height:140px;resize:none;margin-bottom:10px}.rad{position:relative;display:inline-block}.rad input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.rad span{display:inline-flex;align-items:center;min-height:44px;padding:.3em 1.2em;border:1px solid var(--ln);border-radius:99px;background:var(--bg);font-weight:700;font-size:.92rem}.rad input:checked+span{background:var(--pb);color:var(--pf);border-color:var(--pd)}.rad input:focus-visible+span{outline:3px solid var(--at);outline-offset:2px}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#vc .b{margin-top:20px}#pk li{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:.45em 0;border-top:1px solid var(--ln);font-weight:700;font-size:.95rem}#pk li:last-child{border-bottom:1px solid var(--ln)}.x{flex:none;min-height:36px;padding:0 .9em;font:inherit;font-size:.8rem;font-weight:700;color:#ff8a8a;background:0 0;border:1px solid #ff8a8a;border-radius:99px;cursor:pointer}.done{margin-top:14px;padding:12px 16px;border-radius:10px;background:#12261b;border:1px solid #5DB38A;color:#9de8bf;font-weight:700}
 .bar{flex:none;display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--sf);border-top:1px solid var(--ln)}#bs{flex:1;font-weight:700}.bar.busy{background:var(--ac);color:#fff;padding:18px 16px}.bar.fail{background:#8e2a2a;color:#fff;padding:18px 16px}.bar.ok #bs{color:#7fe0a8}.spin{flex:none;width:22px;height:22px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+#bi summary{display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;padding:12px 16px;font-weight:800;border-radius:10px;border:1px solid var(--ln);background:var(--sf)}
+#bi summary::-webkit-details-marker{display:none}
+#bi summary::after{content:"＋";color:var(--at)}
+#bi details[open]>summary{background:var(--as);border-color:var(--ac)}
+#bi details[open]>summary::after{content:"−"}
+#bi summary small{margin-left:auto;color:var(--mu)}
+#bi .bi{margin-top:8px}
+@media(max-width:560px){#bi .bi{flex-direction:column;gap:4px}}
 #bi{display:grid;gap:10px;margin:14px 0 24px}.bi{display:flex;gap:14px;text-decoration:none;background:var(--sf);border:1px solid var(--ln);border-left:5px solid var(--gl);border-radius:10px;padding:12px 14px}.bi:hover,.bi.on{border-color:var(--ac)}.bi.on{background:var(--as)}.bd{flex:none;font:700 1.05rem var(--n);color:var(--at);white-space:nowrap}.bi i{font-style:normal;display:block}.bi b{display:block;line-height:1.5}.ex{color:var(--mu);font-size:.88rem;line-height:1.6}.mm{color:var(--at);font-size:.82rem;font-weight:700;margin-top:5px}
 .post{border:1px solid var(--ln);border-radius:10px;padding:14px 16px;background:var(--sf);margin-bottom:16px}.js .post{display:none}.js .post.on{display:block}.post h3{font-size:1.2rem;margin-bottom:6px}.m{color:var(--mu);font-size:.8rem;margin:6px 0 12px}.pi{display:block;width:100%;max-width:760px;height:auto;margin:12px 0 6px;border-radius:8px;border:1px solid var(--ln)}.pc{color:var(--mu);font-size:.82rem}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.g .c{margin:0;border-top:4px solid var(--ac)}.hh{margin:26px 0 10px;font-size:1.05rem;color:var(--at)}.n{font:700 1.7rem/1.3 var(--n);color:var(--at)}.n small{font:400 .8rem var(--j);color:var(--mu);margin-left:2px}.g .c p{color:var(--mu);font-size:.88rem}.g .c ul{margin:6px 0 0;padding-left:1.2em;font-size:.84rem;color:var(--mu);list-style:disc}.g .c.p .n{font-size:2rem}.pdf{width:100%;height:70vh;min-height:420px;border:1px solid var(--ln);border-radius:10px;background:#fff;margin-top:12px}
@@ -105,7 +113,7 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 <p class="h3">チューンナップ</p><div class="pr"><b>チューンナップ　1台</b><span class="n">6,600</span><b>円</b></div>
 <div class="fb"><p><b>会員登録フォーム</b><br><span class="sm">Click</span></p><a class="b s" href="https://forms.gle/6VVYjA7yY79TRQ6E9" target="_blank" rel="noopener">登録フォーム</a></div></div></section>
 
-<section class="sec" id="blog" data-pg="blog"><div class="w"><p class="eb">Blog</p><h2>THROB blog</h2><p class="sm">最新記事から順に掲載しています。タイトルを押すと、その記事が下に開きます。</p><div id="bi"></div><h3 style="font-size:1.05rem;padding-left:10px;border-left:5px solid var(--ac)">記事</h3><p class="sm" id="bn" style="margin-bottom:10px"></p>
+<section class="sec" id="blog" data-pg="blog"><div class="w"><p class="eb">Blog</p><h2>THROB blog</h2><p class="sm">年月を押すと、日付順に記事が並びます。読みたい記事のタイトルを選んでください。</p><div id="bi"></div><h3 id="blogHeading" style="font-size:1.05rem;padding-left:10px;border-left:5px solid var(--ac)">記事</h3><p class="sm" id="bn" style="margin-bottom:10px"></p>
 <!-- 新しい記事は，下の形で一番上に足します：<div class="post" id="post-英数字" data-date="YYYY.MM.DD" data-read="◯分" data-excerpt="一覧の短い紹介文"><h3>タイトル</h3><p class="m">HAKUBA SPORTS TEAM THROB　◯月◯日　読了時間: ◯分</p><p>本文</p><img class="pi" src="写真URL" alt="写真の内容を短く書く"><p>THROB代表上村</p></div> -->
 <div class="post" id="post-2026-shimokawa" data-date="2026.12.25" data-read="2分" data-excerpt="整備に始まり、整備に終わる。北海道・下川町での4日間を振り返りながら、選手の皆さんに次の練習で思い出してほしい一本についてお話しします。">
 <h3>北海道・下川ジャンプ合宿を終えて｜整備に始まり、整備に終わる</h3>
@@ -116,6 +124,10 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 <p>今回の合宿をひと言で表すと、やっぱり「整備に始まり、整備に終わる」です（笑）。</p>
 <p>朝、まずはジャンプ台を整備して、ようやく一本目。そして、その日の最後の一本を飛び終えたら、また整備。こうして一日の終わりに手をかけた場所を、翌朝、選手たちが滑っていきます。</p>
 <p>いつもスタートに座れば飛べるように準備してくださっている方々のありがたさを、改めて感じた4日間でした。</p>
+<h4 class="hh">着地して、止まるところまでが練習</h4>
+<p>冬のジャンプは、夏に比べてけがをしやすいと感じています。雪の状態によってバーンが不安定になったり、着地したあとに思うように止まれなかったりすることがあるからです。</p>
+<p>昨日はすんなり止まれた場所でも、今日は「あれ、まだ止まらないぞ」と感じることもあります。いろいろな雪の上でスキーをコントロールして、安全に止まれるようになるには、何度も練習を重ねる必要があります。</p>
+<p>その日の雪の状態を確かめることも、着地してからスピードを落とすことも、最後にしっかり止まることも、全部が練習です。難しいときは無理をせず、コーチと一緒に一つずつ、頑張って乗り越えていきましょう！</p>
 <h4 class="hh">一番覚えているのは、どの一本ですか？</h4>
 <p>今回参加した選手の皆さん、今、頭の中に浮かんだのはどんなジャンプでしょうか？</p>
 <p>一番遠くまで飛べた一本でしょうか。それとも、飛距離はもう少しだったけれど、踏み切った瞬間に「これだ！」と感じた一本でしょうか。</p>
@@ -239,11 +251,55 @@ const src=o=>$("sr").textContent=o?`日程は会員ページの最新版と同�
 function load(){fetch(MU,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()}).then(h=>{const d=JSON.parse(h.match(/var\s+THROB_DATA\s*=\s*(\[[\s\S]*?\])\s*;/)[1]);if(!vd(d))throw 0;DATA=d;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);R();NR()}).catch(()=>src(0))}
 /* ページ切り替え・ブログ */
 const PG=[...document.querySelectorAll("[data-pg]")],NV=[...document.querySelectorAll(".ls a")],BP=[...document.querySelectorAll(".post")],BI=$("bi"),pt=p=>p.querySelector("h3").textContent.trim();
-function sw(id,sc){let f=null;BP.forEach(p=>{const o=p.id==id;p.classList.toggle("on",o);if(o)f=p});BI.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.dataset.p==id));if(f){$("bn").textContent="表示中："+pt(f);sc&&setTimeout(()=>f.scrollIntoView({behavior:"smooth"}),30)}}
-function show(n){const b=n&&n.startsWith("blog-")?$("post-"+n.slice(5)):0;if(b)n="blog";PG.forEach(p=>p.classList.toggle("off",p.dataset.pg!=n));NV.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+n));$("sc").scrollTop=0;if(b)sw(b.id,1)}
+/* THROB GA4 */
+const gaId="G-TL98HPS8LK";
+const gaActive=location.hostname==="team-hakuba-nordic.github.io" && location.pathname.startsWith("/throb-hp/");
+const gaLabels={home:"ホーム",school:"スクールメニュー・料金",schedule:"スケジュール",blog:"ブログ一覧",team:"チーム紹介",sponsor:"スポンサー",contact:"お問い合わせ"};
+let gaLast="",gaContext={};
+function gaSend(){window.dataLayer.push(arguments)}
+function gaView(n,post){
+ if(!gaActive || !Object.hasOwn(gaLabels,n))return;
+ const key=post?"blog/"+post.id.slice(5):n;
+ if(key===gaLast)return;
+ const url=new URL("/throb-hp/"+(key==="home"?"":key+"/"),location.origin);
+ if(!gaLast)for(const [k,v] of new URLSearchParams(location.search)){
+  if(/^(utm_(source|medium|campaign|id|content|term)|gclid|gbraid|wbraid)$/.test(k))url.searchParams.set(k,v);
+ }
+ gaContext={page_location:url.href,page_title:(post?pt(post):gaLabels[n])+"｜HAKUBA THROB SPORTS",page_referrer:gaLast?gaContext.page_location:document.referrer};
+ gaLast=key;
+ gaSend("set",{...gaContext});
+ gaSend("event","page_view",{...gaContext});
+}
+if(gaActive){
+ window.dataLayer=window.dataLayer||[];
+ gaSend("js",new Date());
+ gaSend("config",gaId,{send_page_view:false});
+ const tag=document.createElement("script");
+ tag.async=true;
+ tag.src="https://www.googletagmanager.com/gtag/js?id="+gaId;
+ document.head.append(tag);
+ document.addEventListener("click",e=>{
+  const a=e.target.closest('a[href^="https://forms.gle/"]');
+  if(!a)return;
+  const type=({pgsQ1SXVnZy8Wqx27:"practice",a1yRWuErCS21x8QM8:"rental","6VVYjA7yY79TRQ6E9":"membership"})[a.pathname.slice(1)];
+  if(type)gaSend("event",type+"_form_click",{...gaContext,link_text:a.textContent.trim()});
+ });
+}
+function sw(id,sc){let f=null;BP.forEach(p=>{const o=p.id==id;p.classList.toggle("on",o);if(o)f=p});BI.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.dataset.p==id));$("blogHeading").hidden=$("bn").hidden=!f;if(f){BI.querySelector("a.on").closest("details").open=true;$("bn").textContent="表示中："+pt(f);sc&&setTimeout(()=>f.scrollIntoView({behavior:"smooth"}),30)}}
+function show(n){const b=n&&n.startsWith("blog-")?$("post-"+n.slice(5)):0;if(b)n="blog";PG.forEach(p=>p.classList.toggle("off",p.dataset.pg!=n));NV.forEach(a=>a.classList.toggle("on",a.getAttribute("href")=="#"+n));$("sc").scrollTop=0;if(n==="blog")sw(b?b.id:"",!!b);gaView(n,b)}
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();show(a.getAttribute("href").slice(1))}});
-BI.innerHTML=BP.map(p=>{const d=p.dataset;return`<a class=bi href="#blog-${p.id.slice(5)}" data-p="${p.id}"><i class=bd>${d.date}</i><span><b>${pt(p)}</b><i class=ex>${d.excerpt}</i><i class=mm>読了時間: ${d.read}　記事を読む →</i></span></a>`}).join("");
-BP.forEach(p=>p.insertAdjacentHTML("beforeend",'<p><a class=b href="#blog">記事一覧に戻る</a></p>'));$("blog").classList.add("js");sw(BP[0].id);
+const blogMonths=new Map();
+for(const p of [...BP].sort((a,b)=>b.dataset.date.localeCompare(a.dataset.date))){
+ const [year,month]=p.dataset.date.split("."), key=year+"年"+Number(month)+"月";
+ if(!blogMonths.has(key))blogMonths.set(key,[]);
+ blogMonths.get(key).push(p);
+}
+for(const [label,posts] of blogMonths){
+ const box=document.createElement("details");
+ box.innerHTML='<summary><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18"/></svg>'+label+'<small>'+posts.length+'件</small></summary>'+posts.map(p=>{const d=p.dataset;return`<a class=bi href="#blog-${p.id.slice(5)}" data-p="${p.id}"><i class=bd>${d.date}</i><span><b>${pt(p)}</b><i class=ex>${d.excerpt}</i><i class=mm>読了時間: ${d.read}　記事を読む →</i></span></a>`}).join("");
+ BI.append(box);
+}
+BP.forEach(p=>p.insertAdjacentHTML("beforeend",'<p><a class=b href="#blog">記事一覧に戻る</a></p>'));$("blog").classList.add("js");sw("");
 /* SNS・フォーム */
 const SN=[["https://www.youtube.com/@teamthrob","YouTube",'<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="M10 9.2v5.6l5-2.8z"/>'],["https://www.instagram.com/team_hakuba_throb/?hl=ja","Instagram",'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r="1.1"/>'],["https://www.facebook.com/Hakuba-Sports-Team-THROB-103622377967678/","Facebook",'<path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.4-3.5 3.6V11H8v3.5h2.5V21H14v-6.5h2.4l.6-3.5H14V9.1c0-.4.2-.6.6-.6z"/>']];
 document.querySelectorAll(".sns").forEach(e=>e.innerHTML=SN.map(([u,n,p])=>`<a href="${u}" target=_blank rel=noopener><i><svg viewBox="0 0 24 24">${p}</svg></i>${n}</a>`).join(""));
@@ -255,9 +311,6 @@ const cm=new Date().getMonth()+1;sm=[12,1,2,3].includes(cm)?cm:12;$("sr").textCo
 document.onvisibilitychange=()=>!document.hidden&&Date.now()-last>6e4&&load();
 const h=location.hash.slice(1);show(h&&(PG.some(p=>p.dataset.pg==h)||h.startsWith("blog-"))?h:"home");
 })()</script></body></html>
-
-
-
 
 
 
