@@ -1,0 +1,344 @@
+{
+  "events": [
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-12",
+      "end": "",
+      "type": "practice",
+      "place": "栂池高原",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-13",
+      "end": "",
+      "type": "practice",
+      "place": "栂池高原",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "美瑛クロス",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "type": "camp",
+      "place": "美瑛",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-19",
+      "end": "",
+      "type": "practice",
+      "place": "栂池高原",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "北海道ジャンプ",
+      "start": "2026-12-21",
+      "end": "2026-12-24",
+      "type": "camp",
+      "place": "北海道",
+      "sport": "ジャンプ",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-26",
+      "end": "2026-12-27",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-28",
+      "end": "",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "十大戦",
+      "start": "2026-12-29",
+      "end": "2026-12-31",
+      "type": "event",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2026-12-29",
+      "end": "2026-12-30",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "十大戦",
+      "start": "2027-01-01",
+      "end": "2027-01-03",
+      "type": "event",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "type": "camp",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "THROB TIME RACE",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "type": "race",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "野沢ジャンプ",
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "type": "practice",
+      "place": "野沢",
+      "sport": "ジャンプ",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-01-30",
+      "end": "2027-01-31",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-02-01",
+      "end": "2027-02-05",
+      "type": "camp",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "THROB TIME RACE",
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "type": "race",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "インカレサポート",
+      "start": "2027-02-10",
+      "end": "2027-02-17",
+      "type": "event",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-02-20",
+      "end": "2027-02-21",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-02-27",
+      "end": "2027-02-28",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "東医大ロング",
+      "start": "2027-03-03",
+      "end": "",
+      "type": "event",
+      "place": "東医大",
+      "sport": "ロング",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-03-06",
+      "end": "",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "タイムレース（開催を検討中）",
+      "start": "2027-03-07",
+      "end": "",
+      "type": "race",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "東医大ショート",
+      "start": "2027-03-09",
+      "end": "",
+      "type": "event",
+      "place": "東医大",
+      "sport": "ショート",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "東医大リレー",
+      "start": "2027-03-10",
+      "end": "",
+      "type": "event",
+      "place": "東医大",
+      "sport": "リレー",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-03-13",
+      "end": "",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "全国公",
+      "start": "2027-03-14",
+      "end": "2027-03-16",
+      "type": "event",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "関東大会ショート",
+      "start": "2027-03-18",
+      "end": "",
+      "type": "event",
+      "place": "関東大会",
+      "sport": "ショート",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "関東大会リレー",
+      "start": "2027-03-19",
+      "end": "",
+      "type": "event",
+      "place": "関東大会",
+      "sport": "リレー",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "白馬クロス",
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "type": "practice",
+      "place": "白馬",
+      "sport": "クロス",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "ラストレース",
+      "start": "2027-03-20",
+      "end": "",
+      "type": "race",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    },
+    {
+      "title": "ツアー",
+      "start": "2027-03-21",
+      "end": "",
+      "type": "practice",
+      "place": "",
+      "sport": "",
+      "time": "",
+      "note": ""
+    }
+  ]
+}
