@@ -1,0 +1,76 @@
+# Pages CMS の設定ファイル
+media:
+  input: media
+  output: media
+  categories: [image]
+  rename: safe
+  maxsize: 10MB
+
+content:
+  - name: blog
+    label: ブログ
+    type: file
+    path: data/blog.json
+    format: json
+    fields:
+      - name: posts
+        label: 記事
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{date}　{title}"
+        fields:
+          - { name: title, label: タイトル, type: string, required: true }
+          - { name: date, label: 投稿日, type: date, required: true }
+          - { name: excerpt, label: 一覧に出す短い紹介文, type: text }
+          - { name: photo, label: 記事の最初の写真, type: image }
+          - { name: photo_alt, label: 写真の説明, type: string, description: "目の不自由な方や検索エンジン向けの説明です。例：白馬練習会の集合写真" }
+          - { name: photo_caption, label: 写真の下に出す文（なくても可）, type: string }
+          - name: body
+            label: 本文
+            type: rich-text
+            required: true
+            options: { format: html }
+          - name: id
+            label: 記事のURL用の名前（なくても可）
+            type: string
+            description: "半角の英数字とハイフンだけで入力します。例：2027-hakuba-camp。公開後は変えないでください。"
+
+  - name: schedule
+    label: スケジュール
+    type: file
+    path: data/schedule.json
+    format: json
+    description: "一般ページと会員ページの両方に表示されます。会員限定の情報や個人名は入れないでください。"
+    fields:
+      - name: events
+        label: 予定
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{start}　{title}"
+        fields:
+          - { name: title, label: 行事名, type: string, required: true }
+          - { name: start, label: 開始日, type: date, required: true, description: "2026年12月から2027年3月までの日程が表示されます。" }
+          - { name: end, label: 終了日（1日だけなら空欄）, type: date, default: "" }
+          - name: type
+            label: 種類
+            type: select
+            required: true
+            default: practice
+            options:
+              values:
+                - { value: practice, label: 練習会 }
+                - { value: camp, label: 合宿 }
+                - { value: race, label: タイムレース }
+                - { value: event, label: 大会・出張 }
+          - { name: place, label: 会場, type: string }
+          - name: sport
+            label: 競技
+            type: select
+            options:
+              values: [クロス, ジャンプ, ロング, ショート, リレー]
+          - { name: time, label: 時間, type: string, description: "例：9:00〜12:00" }
+          - { name: note, label: 備考, type: text }
