@@ -1,4 +1,5 @@
-# Pages CMS の設定ファイル
+# Pages CMS の設定ファイル（一般ページ）
+# 予定は，会員ページ（throb-m-7k3x）の「スケジュール」で編集します．
 media:
   input: media
   output: media
@@ -36,41 +37,3 @@ content:
             label: 記事のURL用の名前（なくても可）
             type: string
             description: "半角の英数字とハイフンだけで入力します。例：2027-hakuba-camp。公開後は変えないでください。"
-
-  - name: schedule
-    label: スケジュール
-    type: file
-    path: data/schedule.json
-    format: json
-    description: "一般ページと会員ページの両方に表示されます。会員限定の情報や個人名は入れないでください。"
-    fields:
-      - name: events
-        label: 予定
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{start}　{title}"
-        fields:
-          - { name: title, label: 行事名, type: string, required: true }
-          - { name: start, label: 開始日, type: date, required: true, description: "2026年12月から2027年3月までの日程が表示されます。" }
-          - { name: end, label: 終了日（1日だけなら空欄）, type: date, default: "" }
-          - name: type
-            label: 種類
-            type: select
-            required: true
-            default: practice
-            options:
-              values:
-                - { value: practice, label: 練習会 }
-                - { value: camp, label: 合宿 }
-                - { value: race, label: タイムレース }
-                - { value: event, label: 大会・出張 }
-          - { name: place, label: 会場, type: string }
-          - name: sport
-            label: 競技
-            type: select
-            options:
-              values: [クロス, ジャンプ, ロング, ショート, リレー]
-          - { name: time, label: 時間, type: string, description: "例：9:00〜12:00" }
-          - { name: note, label: 備考, type: text }

@@ -144,7 +144,7 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 </main><p class="sm w ft">©2020 by HAKUBA SPORTS TEAM THROB｜長野県白馬村を拠点に、クロスカントリースキー・スキージャンプの指導と選手育成、パーソナルトレーニング、オンライン指導を行うクラブチーム</p></div>
 </div>
 <script>(()=>{
-const SU="data/schedule.json",BU="data/blog.json",Y0=2026;   // 日程とブログのデータ（Pages CMS で編集）
+const SU="../throb-m-7k3x/data/schedule.json",BU="data/blog.json",Y0=2026;   // 日程（会員ページと共通）とブログのデータ．どちらも Pages CMS で編集
 function throbRows(list){
  var out=[],p=function(s){var m=/^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s||"");return m?[+m[1],+m[2],+m[3]]:null},K={practice:1,camp:1,race:1,event:1};
  (Array.isArray(list)?list:[]).forEach(function(x){
@@ -177,7 +177,7 @@ h+=`<div class="${c}"><b>${d}</b><span class=tg>${tg}</span></div>`}
 $("cal").innerHTML=h+"<div class=e></div>".repeat((7-(f+n)%7)%7);$("ch").textContent=y+"年"+m+"月";$("cn").innerHTML=DATA.filter(r=>r[0]==m&&(r[7]||r[8])).map(r=>`<p>${r[0]}/${r[1]}${r[2]>r[1]?"〜"+r[2]:""}　${[r[4],r[7],r[8]].filter(Boolean).map(esc).join("　")}</p>`).join("");[...$("mt").children].forEach(b=>b.setAttribute("aria-selected",+b.dataset.m==m))}
 function NR(){const t=new Date(),T=new Date(t.getFullYear(),t.getMonth(),t.getDate());let b=null;DATA.forEach(r=>{if(r[3]!="race")return;const s=new Date(yr(r[0]),r[0]-1,r[1]);if(new Date(yr(r[0]),r[0]-1,r[2])<T)return;if(!b||s<b.s)b={r,s}});$("nx").innerHTML=b?`<p class=big>${b.r[2]>b.r[1]?dl(b.r[0],b.r[1])+"〜"+b.r[2]+"（"+D[wd(b.r[0],b.r[2])]+"）":dl(b.r[0],b.r[1])}</p><p>${esc(b.r[4])}</p>`:"<p class=big>準備中</p><p>次のイベントの情報は，準備ができ次第お知らせします．</p>"}
 const src=o=>$("sr").textContent=o?`最新の日程を表示しています（${new Date(last).toTimeString().slice(0,5)} 更新）。`:"最新の日程を取得できなかったため、保存済みの日程を表示しています。";
-function load(){fetch(SU+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{const d=throbRows(j.events);if(!vd(d))throw 0;DATA=d;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);R();NR()}).catch(()=>src(0))}
+function load(){fetch(SU+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{const d=throbRows(j.events.filter(x=>x&&x.public===true&&x.start).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0));if(!vd(d))throw 0;DATA=d;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);R();NR()}).catch(()=>src(0))}
 /* ページ切り替え・ブログ */
 let BP=[];
 const PG=[...document.querySelectorAll("[data-pg]")],NV=[...document.querySelectorAll(".ls a")],BI=$("bi"),pt=p=>p.querySelector("h3").textContent.trim();
