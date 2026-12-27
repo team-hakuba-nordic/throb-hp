@@ -41,7 +41,7 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 #bi .bi{margin-top:8px}
 @media(max-width:560px){#bi .bi{flex-direction:column;gap:4px}}
 #bi{display:grid;gap:10px;margin:14px 0 24px}.bi{display:flex;gap:14px;text-decoration:none;background:var(--sf);border:1px solid var(--ln);border-left:5px solid var(--gl);border-radius:10px;padding:12px 14px}.bi:hover,.bi.on{border-color:var(--ac)}.bi.on{background:var(--as)}.bd{flex:none;font:700 1.05rem var(--n);color:var(--at);white-space:nowrap}.bi i{font-style:normal;display:block}.bi b{display:block;line-height:1.5}.ex{color:var(--mu);font-size:.88rem;line-height:1.6}.mm{color:var(--at);font-size:.82rem;font-weight:700;margin-top:5px}
-.post{border:1px solid var(--ln);border-radius:10px;padding:14px 16px;background:var(--sf);margin-bottom:16px}.js .post{display:none}.js .post.on{display:block}.post h3{font-size:1.2rem;margin-bottom:6px}.m{color:var(--mu);font-size:.8rem;margin:6px 0 12px}.pi{display:block;width:100%;max-width:760px;height:auto;margin:12px 0 6px;border-radius:8px;border:1px solid var(--ln)}.pi.top{margin:20px auto}.body>*+p{margin-top:.5em}.pc{color:var(--mu);font-size:.82rem}
+.post{border:1px solid var(--ln);border-radius:10px;padding:14px 16px;background:var(--sf);margin-bottom:16px}.js .post{display:none}.js .post.on{display:block}.post h3{font-size:1.2rem;margin-bottom:6px}.m{color:var(--mu);font-size:.8rem;margin:6px 0 12px}.pi{display:block;width:100%;max-width:760px;height:auto;margin:12px 0 6px;border-radius:8px;border:1px solid var(--ln)}.pn{display:block;margin:1px 0 3px;font:700 .78rem/1.3 var(--n);color:var(--at);text-align:center}.pi.top{margin:20px auto}.body>*+p{margin-top:.5em}.pc{color:var(--mu);font-size:.82rem}
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.g .c{margin:0;border-top:4px solid var(--ac)}.hh{margin:26px 0 10px;font-size:1.05rem;color:var(--at)}.n{font:700 1.7rem/1.3 var(--n);color:var(--at)}.n small{font:400 .8rem var(--j);color:var(--mu);margin-left:2px}.g .c p{color:var(--mu);font-size:.88rem}.g .c ul{margin:6px 0 0;padding-left:1.2em;font-size:.84rem;color:var(--mu);list-style:disc}.g .c.p .n{font-size:2rem}.pdf{width:100%;height:70vh;min-height:420px;border:1px solid var(--ln);border-radius:10px;background:#fff;margin-top:12px}
 .cf{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.cf>img{width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:10px}.r2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.r2 .in{margin-bottom:10px}.fm .in{margin-bottom:10px}@media(max-width:620px){.cf,.r2{grid-template-columns:1fr;gap:20px}}
 /* SEO改善で追加した見た目 */
@@ -98,7 +98,7 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 <div class="tabs" id="mt"></div>
 <div class="lgd"><span class="practice">練習会</span><span class="camp">合宿</span><span class="race">タイムレース</span><span class="event">大会・出張</span></div>
 <p class="sm" id="sr" style="margin-top:10px"></p><h3 id="ch" style="font-size:1.25rem;margin:24px 0 10px"></h3>
-<div class="cal" id="cal"></div><div class="sm" id="cn" style="margin-top:10px"></div><div class="fb"><p><b>練習会に参加したい方は，こちらのフォームからお申し込みください</b><br><span class="sm">Googleフォームが，別のタブで開きます．</span></p><a class="b s" href="https://forms.gle/pgsQ1SXVnZy8Wqx27" target="_blank" rel="noopener">参加申込フォームを開く</a></div>
+<div class="cal" id="cal"></div><p class="sm" id="pnl" style="margin-top:10px" hidden>「○名」は、出席を登録した参加者の人数です（コーチを除く）。変わることがあります。</p><div class="sm" id="cn" style="margin-top:10px"></div><div class="fb"><p><b>練習会に参加したい方は，こちらのフォームからお申し込みください</b><br><span class="sm">Googleフォームが，別のタブで開きます．</span></p><a class="b s" href="https://forms.gle/pgsQ1SXVnZy8Wqx27" target="_blank" rel="noopener">参加申込フォームを開く</a></div>
 <div class="fb"><p><b>レンタルが必要な方は，こちらのフォームからお申し込みください</b><br><span class="sm">サイズなどは，このフォームでお知らせください．</span></p><a class="b s" href="https://forms.gle/a1yRWuErCS21x8QM8" target="_blank" rel="noopener">レンタルフォームを開く</a></div></div></section>
 
 <section class="sec" data-pg="school"><div class="w"><p class="eb">School</p><h2>スクールメニュー</h2>
@@ -144,6 +144,7 @@ nav{background:var(--bg);border-bottom:1px solid var(--ln)}nav .w{display:flex;a
 </main><p class="sm w ft">©2020 by HAKUBA SPORTS TEAM THROB｜長野県白馬村を拠点に、クロスカントリースキー・スキージャンプの指導と選手育成、パーソナルトレーニング、オンライン指導を行うクラブチーム</p></div>
 </div>
 <script>(()=>{
+const CU="";   // 参加人数の取得先（人数だけを返す URL．空欄のときは人数を表示しない）
 const SU="../throb-m-7k3x/data/schedule.json",BU="data/blog.json",Y0=2026;   // 日程（会員ページと共通）とブログのデータ．どちらも Pages CMS で編集
 function throbRows(list){
  var out=[],p=function(s){var m=/^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s||"");return m?[+m[1],+m[2],+m[3]]:null},K={practice:1,camp:1,race:1,event:1};
@@ -170,14 +171,17 @@ let DATA=FB,last=0,sm=12;
 try{const c=JSON.parse(localStorage.tpd||"null");vd(c)&&(DATA=c)}catch(e){}
 const en=(m,d)=>DATA.filter(r=>r[0]==m&&r[1]<=d&&d<=r[2]);
 const chip=(r,dup)=>{const t=r[5],f=t?`<i class=l1>${esc(r[5])}</i><i class=l2>${esc(r[6])}</i>`:esc(r[4]);return`<span class="ct ${r[3]}${t?" t2":""}${dup?" dup":""}"><i class=cx>${f}</i><i class=cc>${t?f:r[3]=="event"||r[3]=="practice"?esc(r[4]):LB[r[3]]}</i></span>`};
+let CNT={};   // {"1/9|クロス":人数}
+const pn=(m,d,r)=>{const n=r[3]=="practice"||r[3]=="camp"?+CNT[m+"/"+d+"|"+(r[6]||"クロス")]||0:0;return n>0?`<i class="pn" aria-label="参加予定${n}名">${n}名</i>`:""};
+function loadCount(){if(CU)fetch(CU,{cache:"no-store"}).then(r=>r.json()).then(j=>{if(!j||!j.ok||!j.counts)return;CNT=j.counts;$("pnl").hidden=!Object.keys(CNT).length;R()}).catch(()=>{})}
 function R(){const m=sm,y=yr(m),f=new Date(y,m-1,1).getDay(),n=new Date(y,m,0).getDate(),t=new Date();let h=D.map((w,i)=>`<div class="h${i==0?" su":i==6?" sa":""}">${w}</div>`).join("")+"<div class=e></div>".repeat(f);
 for(let d=1;d<=n;d++){const w=(f+d-1)%7,es=en(m,d);let c="d"+(w==0?" su":w==6?" sa":"")+(t.getFullYear()==y&&t.getMonth()==m-1&&t.getDate()==d?" td":"")+(es.length&&past(m,d)?" ps":"");
-const sn={};let tg="";es.forEach(r=>{const k=r[5]?r[5]+r[6]:r[3];tg+=chip(r,sn[k]);sn[k]=1});
+const sn={},sc={};let tg="";es.forEach(r=>{const k=r[5]?r[5]+r[6]:r[3],q=r[6]||"クロス",c=sc[q]?"":pn(m,d,r);tg+=chip(r,sn[k])+c;sn[k]=1;if(c)sc[q]=1});
 h+=`<div class="${c}"><b>${d}</b><span class=tg>${tg}</span></div>`}
 $("cal").innerHTML=h+"<div class=e></div>".repeat((7-(f+n)%7)%7);$("ch").textContent=y+"年"+m+"月";$("cn").innerHTML=DATA.filter(r=>r[0]==m&&(r[7]||r[8])).map(r=>`<p>${r[0]}/${r[1]}${r[2]>r[1]?"〜"+r[2]:""}　${[r[4],r[7],r[8]].filter(Boolean).map(esc).join("　")}</p>`).join("");[...$("mt").children].forEach(b=>b.setAttribute("aria-selected",+b.dataset.m==m))}
 function NR(){const t=new Date(),T=new Date(t.getFullYear(),t.getMonth(),t.getDate());let b=null;DATA.forEach(r=>{if(r[3]!="race")return;const s=new Date(yr(r[0]),r[0]-1,r[1]);if(new Date(yr(r[0]),r[0]-1,r[2])<T)return;if(!b||s<b.s)b={r,s}});$("nx").innerHTML=b?`<p class=big>${b.r[2]>b.r[1]?dl(b.r[0],b.r[1])+"〜"+b.r[2]+"（"+D[wd(b.r[0],b.r[2])]+"）":dl(b.r[0],b.r[1])}</p><p>${esc(b.r[4])}</p>`:"<p class=big>準備中</p><p>次のイベントの情報は，準備ができ次第お知らせします．</p>"}
 const src=o=>$("sr").textContent=o?`最新の日程を表示しています（${new Date(last).toTimeString().slice(0,5)} 更新）。`:"最新の日程を取得できなかったため、保存済みの日程を表示しています。";
-function load(){fetch(SU+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{const d=throbRows(j.events.filter(x=>x&&x.public===true&&x.start).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0));if(!vd(d))throw 0;DATA=d;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);R();NR()}).catch(()=>src(0))}
+function load(){fetch(SU+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{const d=throbRows(j.events.filter(x=>x&&x.start).map(x=>x.type=="extra"?{...x,type:"practice"}:x).sort((a,b)=>a.start<b.start?-1:a.start>b.start?1:0));if(!vd(d))throw 0;DATA=d;last=Date.now();try{localStorage.tpd=JSON.stringify(d)}catch(e){}src(1);R();NR()}).catch(()=>src(0))}
 /* ページ切り替え・ブログ */
 let BP=[];
 const PG=[...document.querySelectorAll("[data-pg]")],NV=[...document.querySelectorAll(".ls a")],BI=$("bi"),pt=p=>p.querySelector("h3").textContent.trim();
@@ -253,7 +257,7 @@ $("fm").onsubmit=e=>{e.preventDefault();const f=e.target;location.href="mailto:t
 $("mt").innerHTML=[12,1,2,3].map(m=>`<button type=button class=tab data-m=${m}>${m}月</button>`).join("");
 $("mt").onclick=e=>{const b=e.target.closest("button");if(b){sm=+b.dataset.m;R()}};
 /* 起動 */
-const cm=new Date().getMonth()+1;sm=[12,1,2,3].includes(cm)?cm:12;$("sr").textContent="最新の日程を確認しています…";R();NR();load();setInterval(load,3e5);
+const cm=new Date().getMonth()+1;sm=[12,1,2,3].includes(cm)?cm:12;$("sr").textContent="最新の日程を確認しています…";R();NR();load();loadCount();setInterval(()=>{load();loadCount()},3e5);
 document.onvisibilitychange=()=>!document.hidden&&Date.now()-last>6e4&&load();
 const h=location.hash.slice(1),toPost=h.startsWith("blog-");
 if(toPost)PG.forEach(p=>p.classList.toggle("off",p.dataset.pg!="blog"));else show(h&&PG.some(p=>p.dataset.pg==h)?h:"home");
